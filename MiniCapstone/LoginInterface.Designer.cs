@@ -77,7 +77,7 @@
             this.txtBoxUsername.Name = "txtBoxUsername";
             this.txtBoxUsername.PlaceholderText = "Email";
             this.txtBoxUsername.ReadOnly = false;
-            this.txtBoxUsername.Size = new System.Drawing.Size(365, 47);
+            this.txtBoxUsername.Size = new System.Drawing.Size(365, 48);
             this.txtBoxUsername.TabIndex = 5;
             this.txtBoxUsername.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
             this.txtBoxUsername.UseSystemPasswordChar = false;
@@ -126,7 +126,7 @@
             this.panel1.EdgeColor = System.Drawing.Color.White;
             this.panel1.Location = new System.Drawing.Point(0, 0);
             this.panel1.Name = "panel1";
-            this.panel1.Padding = new System.Windows.Forms.Padding(5, 5, 5, 5);
+            this.panel1.Padding = new System.Windows.Forms.Padding(5);
             this.panel1.Size = new System.Drawing.Size(440, 644);
             this.panel1.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.HighQuality;
             this.panel1.TabIndex = 11;
@@ -137,7 +137,7 @@
             this.pbShowPass.Cursor = System.Windows.Forms.Cursors.Hand;
             this.pbShowPass.Image = global::MiniCapstone.Properties.Resources.eyeclosed;
             this.pbShowPass.Location = new System.Drawing.Point(364, 425);
-            this.pbShowPass.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.pbShowPass.Margin = new System.Windows.Forms.Padding(2);
             this.pbShowPass.Name = "pbShowPass";
             this.pbShowPass.Size = new System.Drawing.Size(30, 28);
             this.pbShowPass.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -149,7 +149,7 @@
             // 
             this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
             this.pictureBox2.Location = new System.Drawing.Point(57, 86);
-            this.pictureBox2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.pictureBox2.Margin = new System.Windows.Forms.Padding(2);
             this.pictureBox2.Name = "pictureBox2";
             this.pictureBox2.Size = new System.Drawing.Size(327, 223);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;

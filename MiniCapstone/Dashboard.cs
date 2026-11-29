@@ -31,5 +31,15 @@ namespace MiniCapstone
         {
 
         }
+
+        private void metroPanel3_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void btnRegisterItem_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
