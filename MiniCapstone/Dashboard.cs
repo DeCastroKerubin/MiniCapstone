@@ -41,5 +41,10 @@ namespace MiniCapstone
         {
 
         }
+
+        private void txtBoxDescription_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
