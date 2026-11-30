@@ -28,17 +28,17 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle12 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle14 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle15 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle16 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle18 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle19 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle17 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle20 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle21 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle22 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle13 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle45 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle47 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle48 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle49 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle51 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle52 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle50 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle53 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle54 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle55 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle46 = new System.Windows.Forms.DataGridViewCellStyle();
             this.panel1 = new ReaLTaiizor.Controls.Panel();
             this.bigLabel1 = new ReaLTaiizor.Controls.BigLabel();
             this.btnExit = new System.Windows.Forms.Button();
@@ -60,11 +60,14 @@
             this.bigTextInventorySearch = new ReaLTaiizor.Controls.BigTextBox();
             this.tabPage2 = new System.Windows.Forms.TabPage();
             this.metroPanel3 = new ReaLTaiizor.Controls.MetroPanel();
+            this.btnClearForm = new ReaLTaiizor.Controls.Button();
+            this.dungeonLabel8 = new ReaLTaiizor.Controls.DungeonLabel();
             this.btnClearImage = new ReaLTaiizor.Controls.Button();
+            this.bigTextBoxDescription = new ReaLTaiizor.Controls.BigTextBox();
             this.btnBrowseImage = new ReaLTaiizor.Controls.Button();
             this.pictureBox = new System.Windows.Forms.PictureBox();
-            this.bigLabel16 = new ReaLTaiizor.Controls.BigLabel();
             this.btnRegisterItem = new ReaLTaiizor.Controls.Button();
+            this.bigLabel16 = new ReaLTaiizor.Controls.BigLabel();
             this.bigLabel14 = new ReaLTaiizor.Controls.BigLabel();
             this.bigTextBoxPhoneNo = new ReaLTaiizor.Controls.BigTextBox();
             this.bigLabel13 = new ReaLTaiizor.Controls.BigLabel();
@@ -84,10 +87,40 @@
             this.bigLabel6 = new ReaLTaiizor.Controls.BigLabel();
             this.bigLabel5 = new ReaLTaiizor.Controls.BigLabel();
             this.tabPage3 = new System.Windows.Forms.TabPage();
-            this.tabPage4 = new System.Windows.Forms.TabPage();
+            this.metroPanelClaim3 = new ReaLTaiizor.Controls.MetroPanel();
+            this.buttonClaimCancel = new ReaLTaiizor.Controls.Button();
+            this.buttonClaimProcessClaim = new ReaLTaiizor.Controls.Button();
+            this.poisonDateTimeClaim = new ReaLTaiizor.Controls.PoisonDateTime();
+            this.poisonComboBoxClaimIDPresented = new ReaLTaiizor.Controls.PoisonComboBox();
+            this.dungeonTextBoxClaimEmail = new ReaLTaiizor.Controls.DungeonTextBox();
+            this.dungeonTextBoxClaimNotes = new ReaLTaiizor.Controls.DungeonTextBox();
+            this.dungeonTextBoxClaimContactNumber = new ReaLTaiizor.Controls.DungeonTextBox();
+            this.dungeonTextBoxClaimFullName = new ReaLTaiizor.Controls.DungeonTextBox();
+            this.dungeonLabel7 = new ReaLTaiizor.Controls.DungeonLabel();
+            this.dungeonLabel19 = new ReaLTaiizor.Controls.DungeonLabel();
+            this.dungeonLabel13 = new ReaLTaiizor.Controls.DungeonLabel();
+            this.dungeonLabel14 = new ReaLTaiizor.Controls.DungeonLabel();
+            this.dungeonLabel15 = new ReaLTaiizor.Controls.DungeonLabel();
+            this.dungeonLabel16 = new ReaLTaiizor.Controls.DungeonLabel();
+            this.dungeonLabel18 = new ReaLTaiizor.Controls.DungeonLabel();
+            this.bigLabel19 = new ReaLTaiizor.Controls.BigLabel();
+            this.metroPanelClaim2 = new ReaLTaiizor.Controls.MetroPanel();
+            this.dungeonHeaderLabelClaimStatus = new ReaLTaiizor.Controls.DungeonHeaderLabel();
+            this.dungeonHeaderLabelClaimData = new ReaLTaiizor.Controls.DungeonHeaderLabel();
+            this.dungeonHeaderLabelClaimLocation = new ReaLTaiizor.Controls.DungeonHeaderLabel();
+            this.dungeonHeaderLabelClaimCategory = new ReaLTaiizor.Controls.DungeonHeaderLabel();
+            this.dungeonHeaderLabelClaimName = new ReaLTaiizor.Controls.DungeonHeaderLabel();
+            this.dungeonHeaderLabelClaimItemID = new ReaLTaiizor.Controls.DungeonHeaderLabel();
+            this.dungeonLabel6 = new ReaLTaiizor.Controls.DungeonLabel();
+            this.dungeonLabel5 = new ReaLTaiizor.Controls.DungeonLabel();
+            this.dungeonLabel4 = new ReaLTaiizor.Controls.DungeonLabel();
+            this.dungeonLabel3 = new ReaLTaiizor.Controls.DungeonLabel();
+            this.dungeonLabel2 = new ReaLTaiizor.Controls.DungeonLabel();
+            this.dungeonLabel1 = new ReaLTaiizor.Controls.DungeonLabel();
+            this.bigLabel18 = new ReaLTaiizor.Controls.BigLabel();
+            this.hopePictureBoxClaim = new ReaLTaiizor.Controls.HopePictureBox();
             this.metroPanelClaim1 = new ReaLTaiizor.Controls.MetroPanel();
-            this.aloneComboBoxCategory = new ReaLTaiizor.Controls.AloneComboBox();
-            this.bigTextBoxClaimSearch = new ReaLTaiizor.Controls.BigTextBox();
+            this.bigLabel20 = new ReaLTaiizor.Controls.BigLabel();
             this.poisonDataGridViewClaim = new ReaLTaiizor.Controls.PoisonDataGridView();
             this.dataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -96,67 +129,34 @@
             this.dataGridViewTextBoxColumn5 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn6 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn7 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.metroPanelClaim2 = new ReaLTaiizor.Controls.MetroPanel();
-            this.hopePictureBoxClaim = new ReaLTaiizor.Controls.HopePictureBox();
-            this.bigLabel18 = new ReaLTaiizor.Controls.BigLabel();
-            this.dungeonLabel1 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.dungeonLabel2 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.dungeonLabel3 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.dungeonLabel4 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.dungeonLabel5 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.dungeonLabel6 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.dungeonLabel16 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.dungeonLabel15 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.dungeonLabel14 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.dungeonLabel13 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.metroPanelClaim3 = new ReaLTaiizor.Controls.MetroPanel();
-            this.dungeonLabel18 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.bigLabel19 = new ReaLTaiizor.Controls.BigLabel();
-            this.bigLabel20 = new ReaLTaiizor.Controls.BigLabel();
-            this.dungeonLabel19 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.dungeonLabel7 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.dungeonTextBoxClaimFullName = new ReaLTaiizor.Controls.DungeonTextBox();
-            this.dungeonTextBoxClaimContactNumber = new ReaLTaiizor.Controls.DungeonTextBox();
-            this.dungeonTextBoxClaimNotes = new ReaLTaiizor.Controls.DungeonTextBox();
-            this.dungeonTextBoxClaimEmail = new ReaLTaiizor.Controls.DungeonTextBox();
-            this.bigTextBoxDescription = new ReaLTaiizor.Controls.BigTextBox();
-            this.poisonComboBoxClaimIDPresented = new ReaLTaiizor.Controls.PoisonComboBox();
-            this.poisonDateTimeClaim = new ReaLTaiizor.Controls.PoisonDateTime();
-            this.dungeonHeaderLabelClaimItemID = new ReaLTaiizor.Controls.DungeonHeaderLabel();
-            this.dungeonHeaderLabelClaimName = new ReaLTaiizor.Controls.DungeonHeaderLabel();
-            this.dungeonHeaderLabelClaimCategory = new ReaLTaiizor.Controls.DungeonHeaderLabel();
-            this.dungeonHeaderLabelClaimLocation = new ReaLTaiizor.Controls.DungeonHeaderLabel();
-            this.dungeonHeaderLabelClaimData = new ReaLTaiizor.Controls.DungeonHeaderLabel();
-            this.dungeonHeaderLabelClaimStatus = new ReaLTaiizor.Controls.DungeonHeaderLabel();
-            this.buttonClaimProcessClaim = new ReaLTaiizor.Controls.Button();
-            this.buttonClaimCancel = new ReaLTaiizor.Controls.Button();
-            this.dungeonLabel8 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.btnClearForm = new ReaLTaiizor.Controls.Button();
-            this.aloneComboBoxHistorySelectAction = new ReaLTaiizor.Controls.AloneComboBox();
-            this.poisonDataGridViewHistory = new ReaLTaiizor.Controls.PoisonDataGridView();
-            this.historyDetails = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.historyPerformedBy = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.historyItemName = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.historyItemID = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.historyAction = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.historyTimestamp = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.historyLogID = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.bigLabel15 = new ReaLTaiizor.Controls.BigLabel();
-            this.dungeonLabel9 = new ReaLTaiizor.Controls.DungeonLabel();
-            this.dungeonTextBoxHistorySearch = new ReaLTaiizor.Controls.DungeonTextBox();
+            this.aloneComboBoxCategory = new ReaLTaiizor.Controls.AloneComboBox();
+            this.bigTextBoxClaimSearch = new ReaLTaiizor.Controls.BigTextBox();
+            this.tabPage4 = new System.Windows.Forms.TabPage();
             this.metroPanel4 = new ReaLTaiizor.Controls.MetroPanel();
-            this.poisonDateTimeHistoryFrom = new ReaLTaiizor.Controls.PoisonDateTime();
-            this.poisonDateTimeHistoryTo = new ReaLTaiizor.Controls.PoisonDateTime();
-            this.bigLabel17 = new ReaLTaiizor.Controls.BigLabel();
             this.bigLabel21 = new ReaLTaiizor.Controls.BigLabel();
-            this.status = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dateReported = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.type = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.location = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.category = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.itemName = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.itemImage = new System.Windows.Forms.DataGridViewImageColumn();
+            this.bigLabel17 = new ReaLTaiizor.Controls.BigLabel();
+            this.poisonDateTimeHistoryTo = new ReaLTaiizor.Controls.PoisonDateTime();
+            this.poisonDateTimeHistoryFrom = new ReaLTaiizor.Controls.PoisonDateTime();
+            this.dungeonTextBoxHistorySearch = new ReaLTaiizor.Controls.DungeonTextBox();
+            this.dungeonLabel9 = new ReaLTaiizor.Controls.DungeonLabel();
+            this.bigLabel15 = new ReaLTaiizor.Controls.BigLabel();
+            this.poisonDataGridViewHistory = new ReaLTaiizor.Controls.PoisonDataGridView();
+            this.historyLogID = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.historyTimestamp = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.historyAction = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.historyItemID = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.historyItemName = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.historyPerformedBy = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.historyDetails = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.aloneComboBoxHistorySelectAction = new ReaLTaiizor.Controls.AloneComboBox();
             this.itemID = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.itemImage = new System.Windows.Forms.DataGridViewImageColumn();
+            this.itemName = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.category = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.location = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.type = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dateReported = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.status = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.panel1.SuspendLayout();
             this.hopeTabPage1.SuspendLayout();
             this.tabPage1.SuspendLayout();
@@ -167,14 +167,14 @@
             this.metroPanel3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox)).BeginInit();
             this.tabPage3.SuspendLayout();
-            this.tabPage4.SuspendLayout();
-            this.metroPanelClaim1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.poisonDataGridViewClaim)).BeginInit();
+            this.metroPanelClaim3.SuspendLayout();
             this.metroPanelClaim2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.hopePictureBoxClaim)).BeginInit();
-            this.metroPanelClaim3.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.poisonDataGridViewHistory)).BeginInit();
+            this.metroPanelClaim1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.poisonDataGridViewClaim)).BeginInit();
+            this.tabPage4.SuspendLayout();
             this.metroPanel4.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.poisonDataGridViewHistory)).BeginInit();
             this.SuspendLayout();
             // 
             // panel1
@@ -311,7 +311,7 @@
             this.bigLabel3.ForeColor = System.Drawing.Color.LightCoral;
             this.bigLabel3.Location = new System.Drawing.Point(341, 36);
             this.bigLabel3.Name = "bigLabel3";
-            this.bigLabel3.Size = new System.Drawing.Size(126, 25);
+            this.bigLabel3.Size = new System.Drawing.Size(119, 25);
             this.bigLabel3.TabIndex = 2;
             this.bigLabel3.Text = "❓Lost items:";
             // 
@@ -382,14 +382,14 @@
             this.poisonDataGridViewInventory.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.poisonDataGridViewInventory.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.None;
             this.poisonDataGridViewInventory.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle12.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle12.BackColor = System.Drawing.Color.DarkBlue;
-            dataGridViewCellStyle12.Font = new System.Drawing.Font("Segoe UI", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            dataGridViewCellStyle12.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle12.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
-            dataGridViewCellStyle12.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
-            dataGridViewCellStyle12.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.poisonDataGridViewInventory.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle12;
+            dataGridViewCellStyle45.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle45.BackColor = System.Drawing.Color.DarkBlue;
+            dataGridViewCellStyle45.Font = new System.Drawing.Font("Segoe UI", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle45.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle45.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
+            dataGridViewCellStyle45.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
+            dataGridViewCellStyle45.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.poisonDataGridViewInventory.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle45;
             this.poisonDataGridViewInventory.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.poisonDataGridViewInventory.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.itemID,
@@ -400,28 +400,28 @@
             this.type,
             this.dateReported,
             this.status});
-            dataGridViewCellStyle14.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle14.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle14.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            dataGridViewCellStyle14.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(136)))), ((int)(((byte)(136)))), ((int)(((byte)(136)))));
-            dataGridViewCellStyle14.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
-            dataGridViewCellStyle14.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
-            dataGridViewCellStyle14.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.poisonDataGridViewInventory.DefaultCellStyle = dataGridViewCellStyle14;
+            dataGridViewCellStyle47.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle47.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle47.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle47.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(136)))), ((int)(((byte)(136)))), ((int)(((byte)(136)))));
+            dataGridViewCellStyle47.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
+            dataGridViewCellStyle47.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
+            dataGridViewCellStyle47.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.poisonDataGridViewInventory.DefaultCellStyle = dataGridViewCellStyle47;
             this.poisonDataGridViewInventory.EnableHeadersVisualStyles = false;
             this.poisonDataGridViewInventory.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
             this.poisonDataGridViewInventory.GridColor = System.Drawing.Color.White;
             this.poisonDataGridViewInventory.Location = new System.Drawing.Point(17, 109);
             this.poisonDataGridViewInventory.Name = "poisonDataGridViewInventory";
             this.poisonDataGridViewInventory.RowHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle15.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle15.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(174)))), ((int)(((byte)(219)))));
-            dataGridViewCellStyle15.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            dataGridViewCellStyle15.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle15.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
-            dataGridViewCellStyle15.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
-            dataGridViewCellStyle15.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.poisonDataGridViewInventory.RowHeadersDefaultCellStyle = dataGridViewCellStyle15;
+            dataGridViewCellStyle48.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle48.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(174)))), ((int)(((byte)(219)))));
+            dataGridViewCellStyle48.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle48.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle48.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
+            dataGridViewCellStyle48.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
+            dataGridViewCellStyle48.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.poisonDataGridViewInventory.RowHeadersDefaultCellStyle = dataGridViewCellStyle48;
             this.poisonDataGridViewInventory.RowHeadersVisible = false;
             this.poisonDataGridViewInventory.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             this.poisonDataGridViewInventory.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
@@ -551,6 +551,38 @@
             this.metroPanel3.ThemeName = "MetroLight";
             this.metroPanel3.Paint += new System.Windows.Forms.PaintEventHandler(this.metroPanel3_Paint);
             // 
+            // btnClearForm
+            // 
+            this.btnClearForm.BackColor = System.Drawing.Color.White;
+            this.btnClearForm.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
+            this.btnClearForm.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnClearForm.EnteredBorderColor = System.Drawing.Color.White;
+            this.btnClearForm.EnteredColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
+            this.btnClearForm.Font = new System.Drawing.Font("Calibri", 15F);
+            this.btnClearForm.Image = null;
+            this.btnClearForm.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnClearForm.InactiveColor = System.Drawing.Color.FloralWhite;
+            this.btnClearForm.Location = new System.Drawing.Point(195, 628);
+            this.btnClearForm.Name = "btnClearForm";
+            this.btnClearForm.PressedBorderColor = System.Drawing.Color.Black;
+            this.btnClearForm.PressedColor = System.Drawing.Color.Silver;
+            this.btnClearForm.Size = new System.Drawing.Size(114, 42);
+            this.btnClearForm.TabIndex = 24;
+            this.btnClearForm.Text = "Clear Form";
+            this.btnClearForm.TextAlignment = System.Drawing.StringAlignment.Center;
+            // 
+            // dungeonLabel8
+            // 
+            this.dungeonLabel8.AutoSize = true;
+            this.dungeonLabel8.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel8.Font = new System.Drawing.Font("Segoe UI", 11F);
+            this.dungeonLabel8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
+            this.dungeonLabel8.Location = new System.Drawing.Point(777, 128);
+            this.dungeonLabel8.Name = "dungeonLabel8";
+            this.dungeonLabel8.Size = new System.Drawing.Size(124, 20);
+            this.dungeonLabel8.TabIndex = 23;
+            this.dungeonLabel8.Text = "Upload an image";
+            // 
             // btnClearImage
             // 
             this.btnClearImage.BackColor = System.Drawing.Color.Transparent;
@@ -571,6 +603,23 @@
             this.btnClearImage.Text = "Clear image";
             this.btnClearImage.TextAlignment = System.Drawing.StringAlignment.Center;
             // 
+            // bigTextBoxDescription
+            // 
+            this.bigTextBoxDescription.BackColor = System.Drawing.Color.Transparent;
+            this.bigTextBoxDescription.Font = new System.Drawing.Font("Tahoma", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bigTextBoxDescription.ForeColor = System.Drawing.Color.DimGray;
+            this.bigTextBoxDescription.Image = null;
+            this.bigTextBoxDescription.Location = new System.Drawing.Point(239, 512);
+            this.bigTextBoxDescription.MaxLength = 32767;
+            this.bigTextBoxDescription.Multiline = true;
+            this.bigTextBoxDescription.Name = "bigTextBoxDescription";
+            this.bigTextBoxDescription.ReadOnly = false;
+            this.bigTextBoxDescription.Size = new System.Drawing.Size(506, 87);
+            this.bigTextBoxDescription.TabIndex = 22;
+            this.bigTextBoxDescription.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
+            this.bigTextBoxDescription.UseSystemPasswordChar = false;
+            this.bigTextBoxDescription.TextChanged += new System.EventHandler(this.txtBoxDescription_TextChanged);
+            // 
             // btnBrowseImage
             // 
             this.btnBrowseImage.BackColor = System.Drawing.Color.Transparent;
@@ -590,26 +639,17 @@
             this.btnBrowseImage.TabIndex = 7;
             this.btnBrowseImage.Text = "📂 Browse image";
             this.btnBrowseImage.TextAlignment = System.Drawing.StringAlignment.Center;
+            this.btnBrowseImage.Click += new System.EventHandler(this.btnBrowseImage_Click);
             // 
             // pictureBox
             // 
+            this.pictureBox.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.pictureBox.Location = new System.Drawing.Point(781, 158);
             this.pictureBox.Name = "pictureBox";
             this.pictureBox.Size = new System.Drawing.Size(395, 441);
+            this.pictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox.TabIndex = 6;
             this.pictureBox.TabStop = false;
-            // 
-            // bigLabel16
-            // 
-            this.bigLabel16.AutoSize = true;
-            this.bigLabel16.BackColor = System.Drawing.Color.Transparent;
-            this.bigLabel16.Font = new System.Drawing.Font("Segoe UI", 15.75F);
-            this.bigLabel16.ForeColor = System.Drawing.Color.Black;
-            this.bigLabel16.Location = new System.Drawing.Point(775, 97);
-            this.bigLabel16.Name = "bigLabel16";
-            this.bigLabel16.Size = new System.Drawing.Size(170, 30);
-            this.bigLabel16.TabIndex = 2;
-            this.bigLabel16.Text = "Item Photograph";
             // 
             // btnRegisterItem
             // 
@@ -631,6 +671,18 @@
             this.btnRegisterItem.Text = "Register Item";
             this.btnRegisterItem.TextAlignment = System.Drawing.StringAlignment.Center;
             this.btnRegisterItem.Click += new System.EventHandler(this.btnRegisterItem_Click);
+            // 
+            // bigLabel16
+            // 
+            this.bigLabel16.AutoSize = true;
+            this.bigLabel16.BackColor = System.Drawing.Color.Transparent;
+            this.bigLabel16.Font = new System.Drawing.Font("Segoe UI", 15.75F);
+            this.bigLabel16.ForeColor = System.Drawing.Color.Black;
+            this.bigLabel16.Location = new System.Drawing.Point(775, 97);
+            this.bigLabel16.Name = "bigLabel16";
+            this.bigLabel16.Size = new System.Drawing.Size(170, 30);
+            this.bigLabel16.TabIndex = 2;
+            this.bigLabel16.Text = "Item Photograph";
             // 
             // bigLabel14
             // 
@@ -707,7 +759,7 @@
             this.poisonDateTimeDate.Location = new System.Drawing.Point(239, 337);
             this.poisonDateTimeDate.MinimumSize = new System.Drawing.Size(0, 29);
             this.poisonDateTimeDate.Name = "poisonDateTimeDate";
-            this.poisonDateTimeDate.Size = new System.Drawing.Size(222, 34);
+            this.poisonDateTimeDate.Size = new System.Drawing.Size(222, 29);
             this.poisonDateTimeDate.TabIndex = 13;
             // 
             // bigLabel11
@@ -860,12 +912,13 @@
             this.bigLabel5.ForeColor = System.Drawing.Color.MidnightBlue;
             this.bigLabel5.Location = new System.Drawing.Point(13, 12);
             this.bigLabel5.Name = "bigLabel5";
-            this.bigLabel5.Size = new System.Drawing.Size(247, 32);
+            this.bigLabel5.Size = new System.Drawing.Size(248, 32);
             this.bigLabel5.TabIndex = 0;
             this.bigLabel5.Text = "＋  Register New Item";
             // 
             // tabPage3
             // 
+            this.tabPage3.BackColor = System.Drawing.Color.Azure;
             this.tabPage3.Controls.Add(this.metroPanelClaim3);
             this.tabPage3.Controls.Add(this.metroPanelClaim2);
             this.tabPage3.Controls.Add(this.metroPanelClaim1);
@@ -875,18 +928,462 @@
             this.tabPage3.Size = new System.Drawing.Size(1249, 729);
             this.tabPage3.TabIndex = 2;
             this.tabPage3.Text = "Claim Item";
-            this.tabPage3.UseVisualStyleBackColor = true;
             // 
-            // tabPage4
+            // metroPanelClaim3
             // 
-            this.tabPage4.Controls.Add(this.metroPanel4);
-            this.tabPage4.Location = new System.Drawing.Point(0, 40);
-            this.tabPage4.Name = "tabPage4";
-            this.tabPage4.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage4.Size = new System.Drawing.Size(1249, 729);
-            this.tabPage4.TabIndex = 3;
-            this.tabPage4.Text = "History Logs";
-            this.tabPage4.UseVisualStyleBackColor = true;
+            this.metroPanelClaim3.BackgroundColor = System.Drawing.Color.White;
+            this.metroPanelClaim3.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(150)))), ((int)(((byte)(150)))), ((int)(((byte)(150)))));
+            this.metroPanelClaim3.BorderThickness = 1;
+            this.metroPanelClaim3.Controls.Add(this.buttonClaimCancel);
+            this.metroPanelClaim3.Controls.Add(this.buttonClaimProcessClaim);
+            this.metroPanelClaim3.Controls.Add(this.poisonDateTimeClaim);
+            this.metroPanelClaim3.Controls.Add(this.poisonComboBoxClaimIDPresented);
+            this.metroPanelClaim3.Controls.Add(this.dungeonTextBoxClaimEmail);
+            this.metroPanelClaim3.Controls.Add(this.dungeonTextBoxClaimNotes);
+            this.metroPanelClaim3.Controls.Add(this.dungeonTextBoxClaimContactNumber);
+            this.metroPanelClaim3.Controls.Add(this.dungeonTextBoxClaimFullName);
+            this.metroPanelClaim3.Controls.Add(this.dungeonLabel7);
+            this.metroPanelClaim3.Controls.Add(this.dungeonLabel19);
+            this.metroPanelClaim3.Controls.Add(this.dungeonLabel13);
+            this.metroPanelClaim3.Controls.Add(this.dungeonLabel14);
+            this.metroPanelClaim3.Controls.Add(this.dungeonLabel15);
+            this.metroPanelClaim3.Controls.Add(this.dungeonLabel16);
+            this.metroPanelClaim3.Controls.Add(this.dungeonLabel18);
+            this.metroPanelClaim3.Controls.Add(this.bigLabel19);
+            this.metroPanelClaim3.Font = new System.Drawing.Font("Segoe UI Emoji", 12.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.metroPanelClaim3.IsDerivedStyle = true;
+            this.metroPanelClaim3.Location = new System.Drawing.Point(497, 332);
+            this.metroPanelClaim3.Name = "metroPanelClaim3";
+            this.metroPanelClaim3.Size = new System.Drawing.Size(739, 376);
+            this.metroPanelClaim3.Style = ReaLTaiizor.Enum.Metro.Style.Light;
+            this.metroPanelClaim3.StyleManager = null;
+            this.metroPanelClaim3.TabIndex = 9;
+            this.metroPanelClaim3.ThemeAuthor = "Taiizor";
+            this.metroPanelClaim3.ThemeName = "MetroLight";
+            // 
+            // buttonClaimCancel
+            // 
+            this.buttonClaimCancel.BackColor = System.Drawing.Color.White;
+            this.buttonClaimCancel.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
+            this.buttonClaimCancel.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.buttonClaimCancel.EnteredBorderColor = System.Drawing.Color.White;
+            this.buttonClaimCancel.EnteredColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
+            this.buttonClaimCancel.Font = new System.Drawing.Font("Gadugi", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonClaimCancel.Image = null;
+            this.buttonClaimCancel.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.buttonClaimCancel.InactiveColor = System.Drawing.Color.GhostWhite;
+            this.buttonClaimCancel.Location = new System.Drawing.Point(648, 327);
+            this.buttonClaimCancel.Name = "buttonClaimCancel";
+            this.buttonClaimCancel.PressedBorderColor = System.Drawing.Color.Black;
+            this.buttonClaimCancel.PressedColor = System.Drawing.Color.Silver;
+            this.buttonClaimCancel.Size = new System.Drawing.Size(74, 33);
+            this.buttonClaimCancel.TabIndex = 27;
+            this.buttonClaimCancel.Text = "Cancel";
+            this.buttonClaimCancel.TextAlignment = System.Drawing.StringAlignment.Center;
+            // 
+            // buttonClaimProcessClaim
+            // 
+            this.buttonClaimProcessClaim.BackColor = System.Drawing.Color.White;
+            this.buttonClaimProcessClaim.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
+            this.buttonClaimProcessClaim.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.buttonClaimProcessClaim.EnteredBorderColor = System.Drawing.Color.White;
+            this.buttonClaimProcessClaim.EnteredColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
+            this.buttonClaimProcessClaim.Font = new System.Drawing.Font("Gadugi", 12F, System.Drawing.FontStyle.Bold);
+            this.buttonClaimProcessClaim.Image = null;
+            this.buttonClaimProcessClaim.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.buttonClaimProcessClaim.InactiveColor = System.Drawing.Color.SteelBlue;
+            this.buttonClaimProcessClaim.Location = new System.Drawing.Point(448, 327);
+            this.buttonClaimProcessClaim.Name = "buttonClaimProcessClaim";
+            this.buttonClaimProcessClaim.PressedBorderColor = System.Drawing.Color.Black;
+            this.buttonClaimProcessClaim.PressedColor = System.Drawing.Color.Silver;
+            this.buttonClaimProcessClaim.Size = new System.Drawing.Size(182, 33);
+            this.buttonClaimProcessClaim.TabIndex = 26;
+            this.buttonClaimProcessClaim.Text = "Process Claim";
+            this.buttonClaimProcessClaim.TextAlignment = System.Drawing.StringAlignment.Center;
+            // 
+            // poisonDateTimeClaim
+            // 
+            this.poisonDateTimeClaim.FontSize = ReaLTaiizor.Extension.Poison.PoisonDateTimeSize.Medium;
+            this.poisonDateTimeClaim.Location = new System.Drawing.Point(212, 269);
+            this.poisonDateTimeClaim.MinimumSize = new System.Drawing.Size(0, 29);
+            this.poisonDateTimeClaim.Name = "poisonDateTimeClaim";
+            this.poisonDateTimeClaim.Size = new System.Drawing.Size(211, 30);
+            this.poisonDateTimeClaim.TabIndex = 25;
+            // 
+            // poisonComboBoxClaimIDPresented
+            // 
+            this.poisonComboBoxClaimIDPresented.FormattingEnabled = true;
+            this.poisonComboBoxClaimIDPresented.ItemHeight = 23;
+            this.poisonComboBoxClaimIDPresented.Location = new System.Drawing.Point(212, 145);
+            this.poisonComboBoxClaimIDPresented.Name = "poisonComboBoxClaimIDPresented";
+            this.poisonComboBoxClaimIDPresented.Size = new System.Drawing.Size(510, 29);
+            this.poisonComboBoxClaimIDPresented.TabIndex = 24;
+            this.poisonComboBoxClaimIDPresented.UseSelectable = true;
+            // 
+            // dungeonTextBoxClaimEmail
+            // 
+            this.dungeonTextBoxClaimEmail.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonTextBoxClaimEmail.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
+            this.dungeonTextBoxClaimEmail.EdgeColor = System.Drawing.Color.White;
+            this.dungeonTextBoxClaimEmail.Font = new System.Drawing.Font("Tahoma", 11F);
+            this.dungeonTextBoxClaimEmail.ForeColor = System.Drawing.Color.DimGray;
+            this.dungeonTextBoxClaimEmail.Location = new System.Drawing.Point(549, 111);
+            this.dungeonTextBoxClaimEmail.MaxLength = 32767;
+            this.dungeonTextBoxClaimEmail.Multiline = false;
+            this.dungeonTextBoxClaimEmail.Name = "dungeonTextBoxClaimEmail";
+            this.dungeonTextBoxClaimEmail.ReadOnly = false;
+            this.dungeonTextBoxClaimEmail.Size = new System.Drawing.Size(173, 28);
+            this.dungeonTextBoxClaimEmail.TabIndex = 22;
+            this.dungeonTextBoxClaimEmail.Text = "kerubin@example.com";
+            this.dungeonTextBoxClaimEmail.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
+            this.dungeonTextBoxClaimEmail.UseSystemPasswordChar = false;
+            // 
+            // dungeonTextBoxClaimNotes
+            // 
+            this.dungeonTextBoxClaimNotes.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonTextBoxClaimNotes.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
+            this.dungeonTextBoxClaimNotes.EdgeColor = System.Drawing.Color.White;
+            this.dungeonTextBoxClaimNotes.Font = new System.Drawing.Font("Tahoma", 11F);
+            this.dungeonTextBoxClaimNotes.ForeColor = System.Drawing.Color.DimGray;
+            this.dungeonTextBoxClaimNotes.Location = new System.Drawing.Point(212, 180);
+            this.dungeonTextBoxClaimNotes.MaxLength = 32767;
+            this.dungeonTextBoxClaimNotes.Multiline = true;
+            this.dungeonTextBoxClaimNotes.Name = "dungeonTextBoxClaimNotes";
+            this.dungeonTextBoxClaimNotes.ReadOnly = false;
+            this.dungeonTextBoxClaimNotes.Size = new System.Drawing.Size(510, 77);
+            this.dungeonTextBoxClaimNotes.TabIndex = 20;
+            this.dungeonTextBoxClaimNotes.Text = "dungeonTextBox4";
+            this.dungeonTextBoxClaimNotes.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
+            this.dungeonTextBoxClaimNotes.UseSystemPasswordChar = false;
+            // 
+            // dungeonTextBoxClaimContactNumber
+            // 
+            this.dungeonTextBoxClaimContactNumber.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonTextBoxClaimContactNumber.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
+            this.dungeonTextBoxClaimContactNumber.EdgeColor = System.Drawing.Color.White;
+            this.dungeonTextBoxClaimContactNumber.Font = new System.Drawing.Font("Tahoma", 11F);
+            this.dungeonTextBoxClaimContactNumber.ForeColor = System.Drawing.Color.DimGray;
+            this.dungeonTextBoxClaimContactNumber.Location = new System.Drawing.Point(212, 111);
+            this.dungeonTextBoxClaimContactNumber.MaxLength = 32767;
+            this.dungeonTextBoxClaimContactNumber.Multiline = false;
+            this.dungeonTextBoxClaimContactNumber.Name = "dungeonTextBoxClaimContactNumber";
+            this.dungeonTextBoxClaimContactNumber.ReadOnly = false;
+            this.dungeonTextBoxClaimContactNumber.Size = new System.Drawing.Size(331, 28);
+            this.dungeonTextBoxClaimContactNumber.TabIndex = 18;
+            this.dungeonTextBoxClaimContactNumber.Text = "dungeonTextBox2";
+            this.dungeonTextBoxClaimContactNumber.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
+            this.dungeonTextBoxClaimContactNumber.UseSystemPasswordChar = false;
+            // 
+            // dungeonTextBoxClaimFullName
+            // 
+            this.dungeonTextBoxClaimFullName.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonTextBoxClaimFullName.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
+            this.dungeonTextBoxClaimFullName.EdgeColor = System.Drawing.Color.White;
+            this.dungeonTextBoxClaimFullName.Font = new System.Drawing.Font("Tahoma", 11F);
+            this.dungeonTextBoxClaimFullName.ForeColor = System.Drawing.Color.DimGray;
+            this.dungeonTextBoxClaimFullName.Location = new System.Drawing.Point(212, 77);
+            this.dungeonTextBoxClaimFullName.MaxLength = 32767;
+            this.dungeonTextBoxClaimFullName.Multiline = false;
+            this.dungeonTextBoxClaimFullName.Name = "dungeonTextBoxClaimFullName";
+            this.dungeonTextBoxClaimFullName.ReadOnly = false;
+            this.dungeonTextBoxClaimFullName.Size = new System.Drawing.Size(331, 28);
+            this.dungeonTextBoxClaimFullName.TabIndex = 17;
+            this.dungeonTextBoxClaimFullName.Text = "dungeonTextBox1";
+            this.dungeonTextBoxClaimFullName.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
+            this.dungeonTextBoxClaimFullName.UseSystemPasswordChar = false;
+            // 
+            // dungeonLabel7
+            // 
+            this.dungeonLabel7.AutoSize = true;
+            this.dungeonLabel7.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel7.Font = new System.Drawing.Font("Segoe UI", 13F);
+            this.dungeonLabel7.ForeColor = System.Drawing.Color.Black;
+            this.dungeonLabel7.Location = new System.Drawing.Point(549, 79);
+            this.dungeonLabel7.Name = "dungeonLabel7";
+            this.dungeonLabel7.Size = new System.Drawing.Size(124, 25);
+            this.dungeonLabel7.TabIndex = 16;
+            this.dungeonLabel7.Text = "Email Address";
+            // 
+            // dungeonLabel19
+            // 
+            this.dungeonLabel19.AutoSize = true;
+            this.dungeonLabel19.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel19.Font = new System.Drawing.Font("Segoe UI", 11F);
+            this.dungeonLabel19.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
+            this.dungeonLabel19.Location = new System.Drawing.Point(17, 39);
+            this.dungeonLabel19.Name = "dungeonLabel19";
+            this.dungeonLabel19.Size = new System.Drawing.Size(284, 20);
+            this.dungeonLabel19.TabIndex = 14;
+            this.dungeonLabel19.Text = "Verify Ownership and record claim details";
+            // 
+            // dungeonLabel13
+            // 
+            this.dungeonLabel13.AutoSize = true;
+            this.dungeonLabel13.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel13.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.dungeonLabel13.ForeColor = System.Drawing.Color.Black;
+            this.dungeonLabel13.Location = new System.Drawing.Point(15, 116);
+            this.dungeonLabel13.Name = "dungeonLabel13";
+            this.dungeonLabel13.Size = new System.Drawing.Size(125, 21);
+            this.dungeonLabel13.TabIndex = 7;
+            this.dungeonLabel13.Text = "Contact Number";
+            // 
+            // dungeonLabel14
+            // 
+            this.dungeonLabel14.AutoSize = true;
+            this.dungeonLabel14.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel14.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.dungeonLabel14.ForeColor = System.Drawing.Color.Black;
+            this.dungeonLabel14.Location = new System.Drawing.Point(15, 269);
+            this.dungeonLabel14.Name = "dungeonLabel14";
+            this.dungeonLabel14.Size = new System.Drawing.Size(171, 21);
+            this.dungeonLabel14.TabIndex = 6;
+            this.dungeonLabel14.Text = "Date and Time Claimed";
+            // 
+            // dungeonLabel15
+            // 
+            this.dungeonLabel15.AutoSize = true;
+            this.dungeonLabel15.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel15.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.dungeonLabel15.ForeColor = System.Drawing.Color.Black;
+            this.dungeonLabel15.Location = new System.Drawing.Point(15, 190);
+            this.dungeonLabel15.Name = "dungeonLabel15";
+            this.dungeonLabel15.Size = new System.Drawing.Size(133, 21);
+            this.dungeonLabel15.TabIndex = 5;
+            this.dungeonLabel15.Text = "Verification Notes";
+            // 
+            // dungeonLabel16
+            // 
+            this.dungeonLabel16.AutoSize = true;
+            this.dungeonLabel16.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel16.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.dungeonLabel16.ForeColor = System.Drawing.Color.Black;
+            this.dungeonLabel16.Location = new System.Drawing.Point(15, 153);
+            this.dungeonLabel16.Name = "dungeonLabel16";
+            this.dungeonLabel16.Size = new System.Drawing.Size(173, 21);
+            this.dungeonLabel16.TabIndex = 4;
+            this.dungeonLabel16.Text = "Identification Presented";
+            // 
+            // dungeonLabel18
+            // 
+            this.dungeonLabel18.AutoSize = true;
+            this.dungeonLabel18.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel18.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.dungeonLabel18.ForeColor = System.Drawing.Color.Black;
+            this.dungeonLabel18.Location = new System.Drawing.Point(15, 79);
+            this.dungeonLabel18.Name = "dungeonLabel18";
+            this.dungeonLabel18.Size = new System.Drawing.Size(147, 21);
+            this.dungeonLabel18.TabIndex = 2;
+            this.dungeonLabel18.Text = "Claimant Full Name";
+            // 
+            // bigLabel19
+            // 
+            this.bigLabel19.AutoSize = true;
+            this.bigLabel19.BackColor = System.Drawing.Color.Transparent;
+            this.bigLabel19.Font = new System.Drawing.Font("Segoe UI Semibold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bigLabel19.ForeColor = System.Drawing.Color.Black;
+            this.bigLabel19.Location = new System.Drawing.Point(15, 13);
+            this.bigLabel19.Name = "bigLabel19";
+            this.bigLabel19.Size = new System.Drawing.Size(218, 25);
+            this.bigLabel19.TabIndex = 1;
+            this.bigLabel19.Text = "2. Claimant Information";
+            // 
+            // metroPanelClaim2
+            // 
+            this.metroPanelClaim2.BackgroundColor = System.Drawing.Color.White;
+            this.metroPanelClaim2.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(150)))), ((int)(((byte)(150)))), ((int)(((byte)(150)))));
+            this.metroPanelClaim2.BorderThickness = 1;
+            this.metroPanelClaim2.Controls.Add(this.dungeonHeaderLabelClaimStatus);
+            this.metroPanelClaim2.Controls.Add(this.dungeonHeaderLabelClaimData);
+            this.metroPanelClaim2.Controls.Add(this.dungeonHeaderLabelClaimLocation);
+            this.metroPanelClaim2.Controls.Add(this.dungeonHeaderLabelClaimCategory);
+            this.metroPanelClaim2.Controls.Add(this.dungeonHeaderLabelClaimName);
+            this.metroPanelClaim2.Controls.Add(this.dungeonHeaderLabelClaimItemID);
+            this.metroPanelClaim2.Controls.Add(this.dungeonLabel6);
+            this.metroPanelClaim2.Controls.Add(this.dungeonLabel5);
+            this.metroPanelClaim2.Controls.Add(this.dungeonLabel4);
+            this.metroPanelClaim2.Controls.Add(this.dungeonLabel3);
+            this.metroPanelClaim2.Controls.Add(this.dungeonLabel2);
+            this.metroPanelClaim2.Controls.Add(this.dungeonLabel1);
+            this.metroPanelClaim2.Controls.Add(this.bigLabel18);
+            this.metroPanelClaim2.Controls.Add(this.hopePictureBoxClaim);
+            this.metroPanelClaim2.IsDerivedStyle = true;
+            this.metroPanelClaim2.Location = new System.Drawing.Point(13, 332);
+            this.metroPanelClaim2.Name = "metroPanelClaim2";
+            this.metroPanelClaim2.Size = new System.Drawing.Size(467, 376);
+            this.metroPanelClaim2.Style = ReaLTaiizor.Enum.Metro.Style.Light;
+            this.metroPanelClaim2.StyleManager = null;
+            this.metroPanelClaim2.TabIndex = 8;
+            this.metroPanelClaim2.ThemeAuthor = "Taiizor";
+            this.metroPanelClaim2.ThemeName = "MetroLight";
+            // 
+            // dungeonHeaderLabelClaimStatus
+            // 
+            this.dungeonHeaderLabelClaimStatus.AutoSize = true;
+            this.dungeonHeaderLabelClaimStatus.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonHeaderLabelClaimStatus.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
+            this.dungeonHeaderLabelClaimStatus.ForeColor = System.Drawing.Color.Black;
+            this.dungeonHeaderLabelClaimStatus.Location = new System.Drawing.Point(156, 335);
+            this.dungeonHeaderLabelClaimStatus.Name = "dungeonHeaderLabelClaimStatus";
+            this.dungeonHeaderLabelClaimStatus.Size = new System.Drawing.Size(205, 25);
+            this.dungeonHeaderLabelClaimStatus.TabIndex = 19;
+            this.dungeonHeaderLabelClaimStatus.Text = "dungeonHeaderLabel6";
+            // 
+            // dungeonHeaderLabelClaimData
+            // 
+            this.dungeonHeaderLabelClaimData.AutoSize = true;
+            this.dungeonHeaderLabelClaimData.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonHeaderLabelClaimData.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
+            this.dungeonHeaderLabelClaimData.ForeColor = System.Drawing.Color.Black;
+            this.dungeonHeaderLabelClaimData.Location = new System.Drawing.Point(156, 302);
+            this.dungeonHeaderLabelClaimData.Name = "dungeonHeaderLabelClaimData";
+            this.dungeonHeaderLabelClaimData.Size = new System.Drawing.Size(205, 25);
+            this.dungeonHeaderLabelClaimData.TabIndex = 18;
+            this.dungeonHeaderLabelClaimData.Text = "dungeonHeaderLabel5";
+            // 
+            // dungeonHeaderLabelClaimLocation
+            // 
+            this.dungeonHeaderLabelClaimLocation.AutoSize = true;
+            this.dungeonHeaderLabelClaimLocation.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonHeaderLabelClaimLocation.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
+            this.dungeonHeaderLabelClaimLocation.ForeColor = System.Drawing.Color.Black;
+            this.dungeonHeaderLabelClaimLocation.Location = new System.Drawing.Point(156, 269);
+            this.dungeonHeaderLabelClaimLocation.Name = "dungeonHeaderLabelClaimLocation";
+            this.dungeonHeaderLabelClaimLocation.Size = new System.Drawing.Size(205, 25);
+            this.dungeonHeaderLabelClaimLocation.TabIndex = 17;
+            this.dungeonHeaderLabelClaimLocation.Text = "dungeonHeaderLabel4";
+            // 
+            // dungeonHeaderLabelClaimCategory
+            // 
+            this.dungeonHeaderLabelClaimCategory.AutoSize = true;
+            this.dungeonHeaderLabelClaimCategory.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonHeaderLabelClaimCategory.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
+            this.dungeonHeaderLabelClaimCategory.ForeColor = System.Drawing.Color.Black;
+            this.dungeonHeaderLabelClaimCategory.Location = new System.Drawing.Point(156, 236);
+            this.dungeonHeaderLabelClaimCategory.Name = "dungeonHeaderLabelClaimCategory";
+            this.dungeonHeaderLabelClaimCategory.Size = new System.Drawing.Size(205, 25);
+            this.dungeonHeaderLabelClaimCategory.TabIndex = 16;
+            this.dungeonHeaderLabelClaimCategory.Text = "dungeonHeaderLabel3";
+            // 
+            // dungeonHeaderLabelClaimName
+            // 
+            this.dungeonHeaderLabelClaimName.AutoSize = true;
+            this.dungeonHeaderLabelClaimName.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonHeaderLabelClaimName.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
+            this.dungeonHeaderLabelClaimName.ForeColor = System.Drawing.Color.Black;
+            this.dungeonHeaderLabelClaimName.Location = new System.Drawing.Point(156, 203);
+            this.dungeonHeaderLabelClaimName.Name = "dungeonHeaderLabelClaimName";
+            this.dungeonHeaderLabelClaimName.Size = new System.Drawing.Size(205, 25);
+            this.dungeonHeaderLabelClaimName.TabIndex = 15;
+            this.dungeonHeaderLabelClaimName.Text = "dungeonHeaderLabel2";
+            // 
+            // dungeonHeaderLabelClaimItemID
+            // 
+            this.dungeonHeaderLabelClaimItemID.AutoSize = true;
+            this.dungeonHeaderLabelClaimItemID.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonHeaderLabelClaimItemID.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
+            this.dungeonHeaderLabelClaimItemID.ForeColor = System.Drawing.Color.Black;
+            this.dungeonHeaderLabelClaimItemID.Location = new System.Drawing.Point(156, 170);
+            this.dungeonHeaderLabelClaimItemID.Name = "dungeonHeaderLabelClaimItemID";
+            this.dungeonHeaderLabelClaimItemID.Size = new System.Drawing.Size(205, 25);
+            this.dungeonHeaderLabelClaimItemID.TabIndex = 14;
+            this.dungeonHeaderLabelClaimItemID.Text = "dungeonHeaderLabel1";
+            // 
+            // dungeonLabel6
+            // 
+            this.dungeonLabel6.AutoSize = true;
+            this.dungeonLabel6.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel6.Font = new System.Drawing.Font("Segoe UI", 13F);
+            this.dungeonLabel6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
+            this.dungeonLabel6.Location = new System.Drawing.Point(13, 335);
+            this.dungeonLabel6.Name = "dungeonLabel6";
+            this.dungeonLabel6.Size = new System.Drawing.Size(60, 25);
+            this.dungeonLabel6.TabIndex = 7;
+            this.dungeonLabel6.Text = "Status";
+            // 
+            // dungeonLabel5
+            // 
+            this.dungeonLabel5.AutoSize = true;
+            this.dungeonLabel5.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel5.Font = new System.Drawing.Font("Segoe UI", 13F);
+            this.dungeonLabel5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
+            this.dungeonLabel5.Location = new System.Drawing.Point(13, 302);
+            this.dungeonLabel5.Name = "dungeonLabel5";
+            this.dungeonLabel5.Size = new System.Drawing.Size(105, 25);
+            this.dungeonLabel5.TabIndex = 6;
+            this.dungeonLabel5.Text = "Date Found";
+            // 
+            // dungeonLabel4
+            // 
+            this.dungeonLabel4.AutoSize = true;
+            this.dungeonLabel4.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel4.Font = new System.Drawing.Font("Segoe UI", 13F);
+            this.dungeonLabel4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
+            this.dungeonLabel4.Location = new System.Drawing.Point(13, 269);
+            this.dungeonLabel4.Name = "dungeonLabel4";
+            this.dungeonLabel4.Size = new System.Drawing.Size(135, 25);
+            this.dungeonLabel4.TabIndex = 5;
+            this.dungeonLabel4.Text = "Location Found";
+            // 
+            // dungeonLabel3
+            // 
+            this.dungeonLabel3.AutoSize = true;
+            this.dungeonLabel3.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel3.Font = new System.Drawing.Font("Segoe UI", 13F);
+            this.dungeonLabel3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
+            this.dungeonLabel3.Location = new System.Drawing.Point(13, 236);
+            this.dungeonLabel3.Name = "dungeonLabel3";
+            this.dungeonLabel3.Size = new System.Drawing.Size(84, 25);
+            this.dungeonLabel3.TabIndex = 4;
+            this.dungeonLabel3.Text = "Category";
+            // 
+            // dungeonLabel2
+            // 
+            this.dungeonLabel2.AutoSize = true;
+            this.dungeonLabel2.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel2.Font = new System.Drawing.Font("Segoe UI", 13F);
+            this.dungeonLabel2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
+            this.dungeonLabel2.Location = new System.Drawing.Point(13, 203);
+            this.dungeonLabel2.Name = "dungeonLabel2";
+            this.dungeonLabel2.Size = new System.Drawing.Size(59, 25);
+            this.dungeonLabel2.TabIndex = 3;
+            this.dungeonLabel2.Text = "Name";
+            // 
+            // dungeonLabel1
+            // 
+            this.dungeonLabel1.AutoSize = true;
+            this.dungeonLabel1.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel1.Font = new System.Drawing.Font("Segoe UI", 13F);
+            this.dungeonLabel1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
+            this.dungeonLabel1.Location = new System.Drawing.Point(13, 170);
+            this.dungeonLabel1.Name = "dungeonLabel1";
+            this.dungeonLabel1.Size = new System.Drawing.Size(66, 25);
+            this.dungeonLabel1.TabIndex = 2;
+            this.dungeonLabel1.Text = "ItemID";
+            // 
+            // bigLabel18
+            // 
+            this.bigLabel18.AutoSize = true;
+            this.bigLabel18.BackColor = System.Drawing.Color.Transparent;
+            this.bigLabel18.Font = new System.Drawing.Font("Segoe UI Semibold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bigLabel18.ForeColor = System.Drawing.Color.Black;
+            this.bigLabel18.Location = new System.Drawing.Point(15, 10);
+            this.bigLabel18.Name = "bigLabel18";
+            this.bigLabel18.Size = new System.Drawing.Size(116, 25);
+            this.bigLabel18.TabIndex = 1;
+            this.bigLabel18.Text = "Item Details";
+            // 
+            // hopePictureBoxClaim
+            // 
+            this.hopePictureBoxClaim.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(196)))), ((int)(((byte)(204)))));
+            this.hopePictureBoxClaim.Location = new System.Drawing.Point(17, 47);
+            this.hopePictureBoxClaim.Name = "hopePictureBoxClaim";
+            this.hopePictureBoxClaim.PixelOffsetType = System.Drawing.Drawing2D.PixelOffsetMode.HighQuality;
+            this.hopePictureBoxClaim.Size = new System.Drawing.Size(106, 98);
+            this.hopePictureBoxClaim.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.HighQuality;
+            this.hopePictureBoxClaim.TabIndex = 0;
+            this.hopePictureBoxClaim.TabStop = false;
+            this.hopePictureBoxClaim.TextRenderingType = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
             // 
             // metroPanelClaim1
             // 
@@ -907,38 +1404,17 @@
             this.metroPanelClaim1.ThemeAuthor = "Taiizor";
             this.metroPanelClaim1.ThemeName = "MetroLight";
             // 
-            // aloneComboBoxCategory
+            // bigLabel20
             // 
-            this.aloneComboBoxCategory.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.aloneComboBoxCategory.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
-            this.aloneComboBoxCategory.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.aloneComboBoxCategory.EnabledCalc = true;
-            this.aloneComboBoxCategory.Font = new System.Drawing.Font("Segoe UI", 12.5F);
-            this.aloneComboBoxCategory.FormattingEnabled = true;
-            this.aloneComboBoxCategory.ItemHeight = 38;
-            this.aloneComboBoxCategory.Items.AddRange(new object[] {
-            "Category: All"});
-            this.aloneComboBoxCategory.Location = new System.Drawing.Point(1012, 53);
-            this.aloneComboBoxCategory.Name = "aloneComboBoxCategory";
-            this.aloneComboBoxCategory.Size = new System.Drawing.Size(194, 44);
-            this.aloneComboBoxCategory.TabIndex = 1;
-            // 
-            // bigTextBoxClaimSearch
-            // 
-            this.bigTextBoxClaimSearch.BackColor = System.Drawing.Color.Transparent;
-            this.bigTextBoxClaimSearch.Font = new System.Drawing.Font("Tahoma", 11F);
-            this.bigTextBoxClaimSearch.ForeColor = System.Drawing.Color.DimGray;
-            this.bigTextBoxClaimSearch.Image = null;
-            this.bigTextBoxClaimSearch.Location = new System.Drawing.Point(17, 54);
-            this.bigTextBoxClaimSearch.MaxLength = 32767;
-            this.bigTextBoxClaimSearch.Multiline = false;
-            this.bigTextBoxClaimSearch.Name = "bigTextBoxClaimSearch";
-            this.bigTextBoxClaimSearch.ReadOnly = false;
-            this.bigTextBoxClaimSearch.Size = new System.Drawing.Size(980, 41);
-            this.bigTextBoxClaimSearch.TabIndex = 0;
-            this.bigTextBoxClaimSearch.Text = "🔍 Search by Item ID, Name, or Description";
-            this.bigTextBoxClaimSearch.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.bigTextBoxClaimSearch.UseSystemPasswordChar = false;
+            this.bigLabel20.AutoSize = true;
+            this.bigLabel20.BackColor = System.Drawing.Color.Transparent;
+            this.bigLabel20.Font = new System.Drawing.Font("Segoe UI Semibold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bigLabel20.ForeColor = System.Drawing.Color.Black;
+            this.bigLabel20.Location = new System.Drawing.Point(15, 14);
+            this.bigLabel20.Name = "bigLabel20";
+            this.bigLabel20.Size = new System.Drawing.Size(222, 25);
+            this.bigLabel20.TabIndex = 9;
+            this.bigLabel20.Text = "1. Select Unclaimed Item";
             // 
             // poisonDataGridViewClaim
             // 
@@ -947,14 +1423,14 @@
             this.poisonDataGridViewClaim.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.poisonDataGridViewClaim.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.None;
             this.poisonDataGridViewClaim.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle16.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle16.BackColor = System.Drawing.Color.DarkBlue;
-            dataGridViewCellStyle16.Font = new System.Drawing.Font("Segoe UI", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            dataGridViewCellStyle16.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle16.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
-            dataGridViewCellStyle16.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
-            dataGridViewCellStyle16.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.poisonDataGridViewClaim.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle16;
+            dataGridViewCellStyle49.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle49.BackColor = System.Drawing.Color.DarkBlue;
+            dataGridViewCellStyle49.Font = new System.Drawing.Font("Segoe UI", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle49.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle49.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
+            dataGridViewCellStyle49.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
+            dataGridViewCellStyle49.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.poisonDataGridViewClaim.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle49;
             this.poisonDataGridViewClaim.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.poisonDataGridViewClaim.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.dataGridViewTextBoxColumn1,
@@ -964,28 +1440,28 @@
             this.dataGridViewTextBoxColumn5,
             this.dataGridViewTextBoxColumn6,
             this.dataGridViewTextBoxColumn7});
-            dataGridViewCellStyle18.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle18.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle18.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            dataGridViewCellStyle18.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(136)))), ((int)(((byte)(136)))), ((int)(((byte)(136)))));
-            dataGridViewCellStyle18.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
-            dataGridViewCellStyle18.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
-            dataGridViewCellStyle18.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.poisonDataGridViewClaim.DefaultCellStyle = dataGridViewCellStyle18;
+            dataGridViewCellStyle51.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle51.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle51.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle51.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(136)))), ((int)(((byte)(136)))), ((int)(((byte)(136)))));
+            dataGridViewCellStyle51.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
+            dataGridViewCellStyle51.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
+            dataGridViewCellStyle51.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.poisonDataGridViewClaim.DefaultCellStyle = dataGridViewCellStyle51;
             this.poisonDataGridViewClaim.EnableHeadersVisualStyles = false;
             this.poisonDataGridViewClaim.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
             this.poisonDataGridViewClaim.GridColor = System.Drawing.Color.White;
             this.poisonDataGridViewClaim.Location = new System.Drawing.Point(17, 103);
             this.poisonDataGridViewClaim.Name = "poisonDataGridViewClaim";
             this.poisonDataGridViewClaim.RowHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle19.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle19.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(174)))), ((int)(((byte)(219)))));
-            dataGridViewCellStyle19.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            dataGridViewCellStyle19.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle19.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
-            dataGridViewCellStyle19.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
-            dataGridViewCellStyle19.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.poisonDataGridViewClaim.RowHeadersDefaultCellStyle = dataGridViewCellStyle19;
+            dataGridViewCellStyle52.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle52.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(174)))), ((int)(((byte)(219)))));
+            dataGridViewCellStyle52.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle52.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle52.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
+            dataGridViewCellStyle52.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
+            dataGridViewCellStyle52.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.poisonDataGridViewClaim.RowHeadersDefaultCellStyle = dataGridViewCellStyle52;
             this.poisonDataGridViewClaim.RowHeadersVisible = false;
             this.poisonDataGridViewClaim.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             this.poisonDataGridViewClaim.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
@@ -995,11 +1471,11 @@
             // dataGridViewTextBoxColumn1
             // 
             this.dataGridViewTextBoxColumn1.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            dataGridViewCellStyle17.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            dataGridViewCellStyle17.ForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle17.SelectionBackColor = System.Drawing.Color.DodgerBlue;
-            dataGridViewCellStyle17.SelectionForeColor = System.Drawing.Color.White;
-            this.dataGridViewTextBoxColumn1.DefaultCellStyle = dataGridViewCellStyle17;
+            dataGridViewCellStyle50.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            dataGridViewCellStyle50.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle50.SelectionBackColor = System.Drawing.Color.DodgerBlue;
+            dataGridViewCellStyle50.SelectionForeColor = System.Drawing.Color.White;
+            this.dataGridViewTextBoxColumn1.DefaultCellStyle = dataGridViewCellStyle50;
             this.dataGridViewTextBoxColumn1.FillWeight = 99.74728F;
             this.dataGridViewTextBoxColumn1.HeaderText = "Item ID";
             this.dataGridViewTextBoxColumn1.Name = "dataGridViewTextBoxColumn1";
@@ -1046,676 +1522,49 @@
             this.dataGridViewTextBoxColumn7.HeaderText = "Status";
             this.dataGridViewTextBoxColumn7.Name = "dataGridViewTextBoxColumn7";
             // 
-            // metroPanelClaim2
-            // 
-            this.metroPanelClaim2.BackgroundColor = System.Drawing.Color.White;
-            this.metroPanelClaim2.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(150)))), ((int)(((byte)(150)))), ((int)(((byte)(150)))));
-            this.metroPanelClaim2.BorderThickness = 1;
-            this.metroPanelClaim2.Controls.Add(this.dungeonHeaderLabelClaimStatus);
-            this.metroPanelClaim2.Controls.Add(this.dungeonHeaderLabelClaimData);
-            this.metroPanelClaim2.Controls.Add(this.dungeonHeaderLabelClaimLocation);
-            this.metroPanelClaim2.Controls.Add(this.dungeonHeaderLabelClaimCategory);
-            this.metroPanelClaim2.Controls.Add(this.dungeonHeaderLabelClaimName);
-            this.metroPanelClaim2.Controls.Add(this.dungeonHeaderLabelClaimItemID);
-            this.metroPanelClaim2.Controls.Add(this.dungeonLabel6);
-            this.metroPanelClaim2.Controls.Add(this.dungeonLabel5);
-            this.metroPanelClaim2.Controls.Add(this.dungeonLabel4);
-            this.metroPanelClaim2.Controls.Add(this.dungeonLabel3);
-            this.metroPanelClaim2.Controls.Add(this.dungeonLabel2);
-            this.metroPanelClaim2.Controls.Add(this.dungeonLabel1);
-            this.metroPanelClaim2.Controls.Add(this.bigLabel18);
-            this.metroPanelClaim2.Controls.Add(this.hopePictureBoxClaim);
-            this.metroPanelClaim2.IsDerivedStyle = true;
-            this.metroPanelClaim2.Location = new System.Drawing.Point(13, 332);
-            this.metroPanelClaim2.Name = "metroPanelClaim2";
-            this.metroPanelClaim2.Size = new System.Drawing.Size(467, 376);
-            this.metroPanelClaim2.Style = ReaLTaiizor.Enum.Metro.Style.Light;
-            this.metroPanelClaim2.StyleManager = null;
-            this.metroPanelClaim2.TabIndex = 8;
-            this.metroPanelClaim2.ThemeAuthor = "Taiizor";
-            this.metroPanelClaim2.ThemeName = "MetroLight";
-            // 
-            // hopePictureBoxClaim
-            // 
-            this.hopePictureBoxClaim.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(196)))), ((int)(((byte)(204)))));
-            this.hopePictureBoxClaim.Location = new System.Drawing.Point(17, 47);
-            this.hopePictureBoxClaim.Name = "hopePictureBoxClaim";
-            this.hopePictureBoxClaim.PixelOffsetType = System.Drawing.Drawing2D.PixelOffsetMode.HighQuality;
-            this.hopePictureBoxClaim.Size = new System.Drawing.Size(106, 98);
-            this.hopePictureBoxClaim.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.HighQuality;
-            this.hopePictureBoxClaim.TabIndex = 0;
-            this.hopePictureBoxClaim.TabStop = false;
-            this.hopePictureBoxClaim.TextRenderingType = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
-            // 
-            // bigLabel18
-            // 
-            this.bigLabel18.AutoSize = true;
-            this.bigLabel18.BackColor = System.Drawing.Color.Transparent;
-            this.bigLabel18.Font = new System.Drawing.Font("Segoe UI Semibold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bigLabel18.ForeColor = System.Drawing.Color.Black;
-            this.bigLabel18.Location = new System.Drawing.Point(15, 10);
-            this.bigLabel18.Name = "bigLabel18";
-            this.bigLabel18.Size = new System.Drawing.Size(116, 25);
-            this.bigLabel18.TabIndex = 1;
-            this.bigLabel18.Text = "Item Details";
-            // 
-            // dungeonLabel1
-            // 
-            this.dungeonLabel1.AutoSize = true;
-            this.dungeonLabel1.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel1.Font = new System.Drawing.Font("Segoe UI", 13F);
-            this.dungeonLabel1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
-            this.dungeonLabel1.Location = new System.Drawing.Point(13, 170);
-            this.dungeonLabel1.Name = "dungeonLabel1";
-            this.dungeonLabel1.Size = new System.Drawing.Size(66, 25);
-            this.dungeonLabel1.TabIndex = 2;
-            this.dungeonLabel1.Text = "ItemID";
-            // 
-            // dungeonLabel2
-            // 
-            this.dungeonLabel2.AutoSize = true;
-            this.dungeonLabel2.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel2.Font = new System.Drawing.Font("Segoe UI", 13F);
-            this.dungeonLabel2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
-            this.dungeonLabel2.Location = new System.Drawing.Point(13, 203);
-            this.dungeonLabel2.Name = "dungeonLabel2";
-            this.dungeonLabel2.Size = new System.Drawing.Size(59, 25);
-            this.dungeonLabel2.TabIndex = 3;
-            this.dungeonLabel2.Text = "Name";
-            // 
-            // dungeonLabel3
-            // 
-            this.dungeonLabel3.AutoSize = true;
-            this.dungeonLabel3.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel3.Font = new System.Drawing.Font("Segoe UI", 13F);
-            this.dungeonLabel3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
-            this.dungeonLabel3.Location = new System.Drawing.Point(13, 236);
-            this.dungeonLabel3.Name = "dungeonLabel3";
-            this.dungeonLabel3.Size = new System.Drawing.Size(84, 25);
-            this.dungeonLabel3.TabIndex = 4;
-            this.dungeonLabel3.Text = "Category";
-            // 
-            // dungeonLabel4
-            // 
-            this.dungeonLabel4.AutoSize = true;
-            this.dungeonLabel4.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel4.Font = new System.Drawing.Font("Segoe UI", 13F);
-            this.dungeonLabel4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
-            this.dungeonLabel4.Location = new System.Drawing.Point(13, 269);
-            this.dungeonLabel4.Name = "dungeonLabel4";
-            this.dungeonLabel4.Size = new System.Drawing.Size(135, 25);
-            this.dungeonLabel4.TabIndex = 5;
-            this.dungeonLabel4.Text = "Location Found";
-            // 
-            // dungeonLabel5
-            // 
-            this.dungeonLabel5.AutoSize = true;
-            this.dungeonLabel5.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel5.Font = new System.Drawing.Font("Segoe UI", 13F);
-            this.dungeonLabel5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
-            this.dungeonLabel5.Location = new System.Drawing.Point(13, 302);
-            this.dungeonLabel5.Name = "dungeonLabel5";
-            this.dungeonLabel5.Size = new System.Drawing.Size(105, 25);
-            this.dungeonLabel5.TabIndex = 6;
-            this.dungeonLabel5.Text = "Date Found";
-            // 
-            // dungeonLabel6
-            // 
-            this.dungeonLabel6.AutoSize = true;
-            this.dungeonLabel6.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel6.Font = new System.Drawing.Font("Segoe UI", 13F);
-            this.dungeonLabel6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
-            this.dungeonLabel6.Location = new System.Drawing.Point(13, 335);
-            this.dungeonLabel6.Name = "dungeonLabel6";
-            this.dungeonLabel6.Size = new System.Drawing.Size(60, 25);
-            this.dungeonLabel6.TabIndex = 7;
-            this.dungeonLabel6.Text = "Status";
-            // 
-            // dungeonLabel16
-            // 
-            this.dungeonLabel16.AutoSize = true;
-            this.dungeonLabel16.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel16.Font = new System.Drawing.Font("Segoe UI", 12F);
-            this.dungeonLabel16.ForeColor = System.Drawing.Color.Black;
-            this.dungeonLabel16.Location = new System.Drawing.Point(15, 153);
-            this.dungeonLabel16.Name = "dungeonLabel16";
-            this.dungeonLabel16.Size = new System.Drawing.Size(173, 21);
-            this.dungeonLabel16.TabIndex = 4;
-            this.dungeonLabel16.Text = "Identification Presented";
-            // 
-            // dungeonLabel15
-            // 
-            this.dungeonLabel15.AutoSize = true;
-            this.dungeonLabel15.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel15.Font = new System.Drawing.Font("Segoe UI", 12F);
-            this.dungeonLabel15.ForeColor = System.Drawing.Color.Black;
-            this.dungeonLabel15.Location = new System.Drawing.Point(15, 190);
-            this.dungeonLabel15.Name = "dungeonLabel15";
-            this.dungeonLabel15.Size = new System.Drawing.Size(133, 21);
-            this.dungeonLabel15.TabIndex = 5;
-            this.dungeonLabel15.Text = "Verification Notes";
-            // 
-            // dungeonLabel14
-            // 
-            this.dungeonLabel14.AutoSize = true;
-            this.dungeonLabel14.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel14.Font = new System.Drawing.Font("Segoe UI", 12F);
-            this.dungeonLabel14.ForeColor = System.Drawing.Color.Black;
-            this.dungeonLabel14.Location = new System.Drawing.Point(15, 269);
-            this.dungeonLabel14.Name = "dungeonLabel14";
-            this.dungeonLabel14.Size = new System.Drawing.Size(171, 21);
-            this.dungeonLabel14.TabIndex = 6;
-            this.dungeonLabel14.Text = "Date and Time Claimed";
-            // 
-            // dungeonLabel13
-            // 
-            this.dungeonLabel13.AutoSize = true;
-            this.dungeonLabel13.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel13.Font = new System.Drawing.Font("Segoe UI", 12F);
-            this.dungeonLabel13.ForeColor = System.Drawing.Color.Black;
-            this.dungeonLabel13.Location = new System.Drawing.Point(15, 116);
-            this.dungeonLabel13.Name = "dungeonLabel13";
-            this.dungeonLabel13.Size = new System.Drawing.Size(125, 21);
-            this.dungeonLabel13.TabIndex = 7;
-            this.dungeonLabel13.Text = "Contact Number";
-            // 
-            // metroPanelClaim3
-            // 
-            this.metroPanelClaim3.BackgroundColor = System.Drawing.Color.White;
-            this.metroPanelClaim3.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(150)))), ((int)(((byte)(150)))), ((int)(((byte)(150)))));
-            this.metroPanelClaim3.BorderThickness = 1;
-            this.metroPanelClaim3.Controls.Add(this.buttonClaimCancel);
-            this.metroPanelClaim3.Controls.Add(this.buttonClaimProcessClaim);
-            this.metroPanelClaim3.Controls.Add(this.poisonDateTimeClaim);
-            this.metroPanelClaim3.Controls.Add(this.poisonComboBoxClaimIDPresented);
-            this.metroPanelClaim3.Controls.Add(this.dungeonTextBoxClaimEmail);
-            this.metroPanelClaim3.Controls.Add(this.dungeonTextBoxClaimNotes);
-            this.metroPanelClaim3.Controls.Add(this.dungeonTextBoxClaimContactNumber);
-            this.metroPanelClaim3.Controls.Add(this.dungeonTextBoxClaimFullName);
-            this.metroPanelClaim3.Controls.Add(this.dungeonLabel7);
-            this.metroPanelClaim3.Controls.Add(this.dungeonLabel19);
-            this.metroPanelClaim3.Controls.Add(this.dungeonLabel13);
-            this.metroPanelClaim3.Controls.Add(this.dungeonLabel14);
-            this.metroPanelClaim3.Controls.Add(this.dungeonLabel15);
-            this.metroPanelClaim3.Controls.Add(this.dungeonLabel16);
-            this.metroPanelClaim3.Controls.Add(this.dungeonLabel18);
-            this.metroPanelClaim3.Controls.Add(this.bigLabel19);
-            this.metroPanelClaim3.Font = new System.Drawing.Font("Segoe UI Emoji", 12.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.metroPanelClaim3.IsDerivedStyle = true;
-            this.metroPanelClaim3.Location = new System.Drawing.Point(497, 332);
-            this.metroPanelClaim3.Name = "metroPanelClaim3";
-            this.metroPanelClaim3.Size = new System.Drawing.Size(739, 376);
-            this.metroPanelClaim3.Style = ReaLTaiizor.Enum.Metro.Style.Light;
-            this.metroPanelClaim3.StyleManager = null;
-            this.metroPanelClaim3.TabIndex = 9;
-            this.metroPanelClaim3.ThemeAuthor = "Taiizor";
-            this.metroPanelClaim3.ThemeName = "MetroLight";
-            // 
-            // dungeonLabel18
-            // 
-            this.dungeonLabel18.AutoSize = true;
-            this.dungeonLabel18.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel18.Font = new System.Drawing.Font("Segoe UI", 12F);
-            this.dungeonLabel18.ForeColor = System.Drawing.Color.Black;
-            this.dungeonLabel18.Location = new System.Drawing.Point(15, 79);
-            this.dungeonLabel18.Name = "dungeonLabel18";
-            this.dungeonLabel18.Size = new System.Drawing.Size(147, 21);
-            this.dungeonLabel18.TabIndex = 2;
-            this.dungeonLabel18.Text = "Claimant Full Name";
-            // 
-            // bigLabel19
-            // 
-            this.bigLabel19.AutoSize = true;
-            this.bigLabel19.BackColor = System.Drawing.Color.Transparent;
-            this.bigLabel19.Font = new System.Drawing.Font("Segoe UI Semibold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bigLabel19.ForeColor = System.Drawing.Color.Black;
-            this.bigLabel19.Location = new System.Drawing.Point(15, 13);
-            this.bigLabel19.Name = "bigLabel19";
-            this.bigLabel19.Size = new System.Drawing.Size(218, 25);
-            this.bigLabel19.TabIndex = 1;
-            this.bigLabel19.Text = "2. Claimant Information";
-            // 
-            // bigLabel20
-            // 
-            this.bigLabel20.AutoSize = true;
-            this.bigLabel20.BackColor = System.Drawing.Color.Transparent;
-            this.bigLabel20.Font = new System.Drawing.Font("Segoe UI Semibold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bigLabel20.ForeColor = System.Drawing.Color.Black;
-            this.bigLabel20.Location = new System.Drawing.Point(15, 14);
-            this.bigLabel20.Name = "bigLabel20";
-            this.bigLabel20.Size = new System.Drawing.Size(222, 25);
-            this.bigLabel20.TabIndex = 9;
-            this.bigLabel20.Text = "1. Select Unclaimed Item";
-            // 
-            // dungeonLabel19
-            // 
-            this.dungeonLabel19.AutoSize = true;
-            this.dungeonLabel19.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel19.Font = new System.Drawing.Font("Segoe UI", 11F);
-            this.dungeonLabel19.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
-            this.dungeonLabel19.Location = new System.Drawing.Point(17, 39);
-            this.dungeonLabel19.Name = "dungeonLabel19";
-            this.dungeonLabel19.Size = new System.Drawing.Size(284, 20);
-            this.dungeonLabel19.TabIndex = 14;
-            this.dungeonLabel19.Text = "Verify Ownership and record claim details";
-            // 
-            // dungeonLabel7
-            // 
-            this.dungeonLabel7.AutoSize = true;
-            this.dungeonLabel7.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel7.Font = new System.Drawing.Font("Segoe UI", 13F);
-            this.dungeonLabel7.ForeColor = System.Drawing.Color.Black;
-            this.dungeonLabel7.Location = new System.Drawing.Point(549, 79);
-            this.dungeonLabel7.Name = "dungeonLabel7";
-            this.dungeonLabel7.Size = new System.Drawing.Size(124, 25);
-            this.dungeonLabel7.TabIndex = 16;
-            this.dungeonLabel7.Text = "Email Address";
-            // 
-            // dungeonTextBoxClaimFullName
-            // 
-            this.dungeonTextBoxClaimFullName.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonTextBoxClaimFullName.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.dungeonTextBoxClaimFullName.EdgeColor = System.Drawing.Color.White;
-            this.dungeonTextBoxClaimFullName.Font = new System.Drawing.Font("Tahoma", 11F);
-            this.dungeonTextBoxClaimFullName.ForeColor = System.Drawing.Color.DimGray;
-            this.dungeonTextBoxClaimFullName.Location = new System.Drawing.Point(212, 77);
-            this.dungeonTextBoxClaimFullName.MaxLength = 32767;
-            this.dungeonTextBoxClaimFullName.Multiline = false;
-            this.dungeonTextBoxClaimFullName.Name = "dungeonTextBoxClaimFullName";
-            this.dungeonTextBoxClaimFullName.ReadOnly = false;
-            this.dungeonTextBoxClaimFullName.Size = new System.Drawing.Size(331, 28);
-            this.dungeonTextBoxClaimFullName.TabIndex = 17;
-            this.dungeonTextBoxClaimFullName.Text = "dungeonTextBox1";
-            this.dungeonTextBoxClaimFullName.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.dungeonTextBoxClaimFullName.UseSystemPasswordChar = false;
-            // 
-            // dungeonTextBoxClaimContactNumber
-            // 
-            this.dungeonTextBoxClaimContactNumber.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonTextBoxClaimContactNumber.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.dungeonTextBoxClaimContactNumber.EdgeColor = System.Drawing.Color.White;
-            this.dungeonTextBoxClaimContactNumber.Font = new System.Drawing.Font("Tahoma", 11F);
-            this.dungeonTextBoxClaimContactNumber.ForeColor = System.Drawing.Color.DimGray;
-            this.dungeonTextBoxClaimContactNumber.Location = new System.Drawing.Point(212, 111);
-            this.dungeonTextBoxClaimContactNumber.MaxLength = 32767;
-            this.dungeonTextBoxClaimContactNumber.Multiline = false;
-            this.dungeonTextBoxClaimContactNumber.Name = "dungeonTextBoxClaimContactNumber";
-            this.dungeonTextBoxClaimContactNumber.ReadOnly = false;
-            this.dungeonTextBoxClaimContactNumber.Size = new System.Drawing.Size(331, 28);
-            this.dungeonTextBoxClaimContactNumber.TabIndex = 18;
-            this.dungeonTextBoxClaimContactNumber.Text = "dungeonTextBox2";
-            this.dungeonTextBoxClaimContactNumber.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.dungeonTextBoxClaimContactNumber.UseSystemPasswordChar = false;
-            // 
-            // dungeonTextBoxClaimNotes
-            // 
-            this.dungeonTextBoxClaimNotes.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonTextBoxClaimNotes.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.dungeonTextBoxClaimNotes.EdgeColor = System.Drawing.Color.White;
-            this.dungeonTextBoxClaimNotes.Font = new System.Drawing.Font("Tahoma", 11F);
-            this.dungeonTextBoxClaimNotes.ForeColor = System.Drawing.Color.DimGray;
-            this.dungeonTextBoxClaimNotes.Location = new System.Drawing.Point(212, 180);
-            this.dungeonTextBoxClaimNotes.MaxLength = 32767;
-            this.dungeonTextBoxClaimNotes.Multiline = true;
-            this.dungeonTextBoxClaimNotes.Name = "dungeonTextBoxClaimNotes";
-            this.dungeonTextBoxClaimNotes.ReadOnly = false;
-            this.dungeonTextBoxClaimNotes.Size = new System.Drawing.Size(510, 77);
-            this.dungeonTextBoxClaimNotes.TabIndex = 20;
-            this.dungeonTextBoxClaimNotes.Text = "dungeonTextBox4";
-            this.dungeonTextBoxClaimNotes.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.dungeonTextBoxClaimNotes.UseSystemPasswordChar = false;
-            // 
-            // dungeonTextBoxClaimEmail
-            // 
-            this.dungeonTextBoxClaimEmail.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonTextBoxClaimEmail.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.dungeonTextBoxClaimEmail.EdgeColor = System.Drawing.Color.White;
-            this.dungeonTextBoxClaimEmail.Font = new System.Drawing.Font("Tahoma", 11F);
-            this.dungeonTextBoxClaimEmail.ForeColor = System.Drawing.Color.DimGray;
-            this.dungeonTextBoxClaimEmail.Location = new System.Drawing.Point(549, 111);
-            this.dungeonTextBoxClaimEmail.MaxLength = 32767;
-            this.dungeonTextBoxClaimEmail.Multiline = false;
-            this.dungeonTextBoxClaimEmail.Name = "dungeonTextBoxClaimEmail";
-            this.dungeonTextBoxClaimEmail.ReadOnly = false;
-            this.dungeonTextBoxClaimEmail.Size = new System.Drawing.Size(173, 28);
-            this.dungeonTextBoxClaimEmail.TabIndex = 22;
-            this.dungeonTextBoxClaimEmail.Text = "kerubin@example.com";
-            this.dungeonTextBoxClaimEmail.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.dungeonTextBoxClaimEmail.UseSystemPasswordChar = false;
-            // 
-            // bigTextBoxDescription
-            // 
-            this.bigTextBoxDescription.BackColor = System.Drawing.Color.Transparent;
-            this.bigTextBoxDescription.Font = new System.Drawing.Font("Tahoma", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bigTextBoxDescription.ForeColor = System.Drawing.Color.DimGray;
-            this.bigTextBoxDescription.Image = null;
-            this.bigTextBoxDescription.Location = new System.Drawing.Point(239, 512);
-            this.bigTextBoxDescription.MaxLength = 32767;
-            this.bigTextBoxDescription.Multiline = true;
-            this.bigTextBoxDescription.Name = "bigTextBoxDescription";
-            this.bigTextBoxDescription.ReadOnly = false;
-            this.bigTextBoxDescription.Size = new System.Drawing.Size(506, 87);
-            this.bigTextBoxDescription.TabIndex = 22;
-            this.bigTextBoxDescription.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.bigTextBoxDescription.UseSystemPasswordChar = false;
-            this.bigTextBoxDescription.TextChanged += new System.EventHandler(this.txtBoxDescription_TextChanged);
-            // 
-            // poisonComboBoxClaimIDPresented
-            // 
-            this.poisonComboBoxClaimIDPresented.FormattingEnabled = true;
-            this.poisonComboBoxClaimIDPresented.ItemHeight = 23;
-            this.poisonComboBoxClaimIDPresented.Location = new System.Drawing.Point(212, 145);
-            this.poisonComboBoxClaimIDPresented.Name = "poisonComboBoxClaimIDPresented";
-            this.poisonComboBoxClaimIDPresented.Size = new System.Drawing.Size(510, 29);
-            this.poisonComboBoxClaimIDPresented.TabIndex = 24;
-            this.poisonComboBoxClaimIDPresented.UseSelectable = true;
-            // 
-            // poisonDateTimeClaim
-            // 
-            this.poisonDateTimeClaim.FontSize = ReaLTaiizor.Extension.Poison.PoisonDateTimeSize.Medium;
-            this.poisonDateTimeClaim.Location = new System.Drawing.Point(212, 269);
-            this.poisonDateTimeClaim.MinimumSize = new System.Drawing.Size(0, 29);
-            this.poisonDateTimeClaim.Name = "poisonDateTimeClaim";
-            this.poisonDateTimeClaim.Size = new System.Drawing.Size(211, 30);
-            this.poisonDateTimeClaim.TabIndex = 25;
-            // 
-            // dungeonHeaderLabelClaimItemID
-            // 
-            this.dungeonHeaderLabelClaimItemID.AutoSize = true;
-            this.dungeonHeaderLabelClaimItemID.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonHeaderLabelClaimItemID.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
-            this.dungeonHeaderLabelClaimItemID.ForeColor = System.Drawing.Color.Black;
-            this.dungeonHeaderLabelClaimItemID.Location = new System.Drawing.Point(156, 170);
-            this.dungeonHeaderLabelClaimItemID.Name = "dungeonHeaderLabelClaimItemID";
-            this.dungeonHeaderLabelClaimItemID.Size = new System.Drawing.Size(205, 25);
-            this.dungeonHeaderLabelClaimItemID.TabIndex = 14;
-            this.dungeonHeaderLabelClaimItemID.Text = "dungeonHeaderLabel1";
-            // 
-            // dungeonHeaderLabelClaimName
-            // 
-            this.dungeonHeaderLabelClaimName.AutoSize = true;
-            this.dungeonHeaderLabelClaimName.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonHeaderLabelClaimName.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
-            this.dungeonHeaderLabelClaimName.ForeColor = System.Drawing.Color.Black;
-            this.dungeonHeaderLabelClaimName.Location = new System.Drawing.Point(156, 203);
-            this.dungeonHeaderLabelClaimName.Name = "dungeonHeaderLabelClaimName";
-            this.dungeonHeaderLabelClaimName.Size = new System.Drawing.Size(205, 25);
-            this.dungeonHeaderLabelClaimName.TabIndex = 15;
-            this.dungeonHeaderLabelClaimName.Text = "dungeonHeaderLabel2";
-            // 
-            // dungeonHeaderLabelClaimCategory
-            // 
-            this.dungeonHeaderLabelClaimCategory.AutoSize = true;
-            this.dungeonHeaderLabelClaimCategory.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonHeaderLabelClaimCategory.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
-            this.dungeonHeaderLabelClaimCategory.ForeColor = System.Drawing.Color.Black;
-            this.dungeonHeaderLabelClaimCategory.Location = new System.Drawing.Point(156, 236);
-            this.dungeonHeaderLabelClaimCategory.Name = "dungeonHeaderLabelClaimCategory";
-            this.dungeonHeaderLabelClaimCategory.Size = new System.Drawing.Size(205, 25);
-            this.dungeonHeaderLabelClaimCategory.TabIndex = 16;
-            this.dungeonHeaderLabelClaimCategory.Text = "dungeonHeaderLabel3";
-            // 
-            // dungeonHeaderLabelClaimLocation
-            // 
-            this.dungeonHeaderLabelClaimLocation.AutoSize = true;
-            this.dungeonHeaderLabelClaimLocation.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonHeaderLabelClaimLocation.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
-            this.dungeonHeaderLabelClaimLocation.ForeColor = System.Drawing.Color.Black;
-            this.dungeonHeaderLabelClaimLocation.Location = new System.Drawing.Point(156, 269);
-            this.dungeonHeaderLabelClaimLocation.Name = "dungeonHeaderLabelClaimLocation";
-            this.dungeonHeaderLabelClaimLocation.Size = new System.Drawing.Size(205, 25);
-            this.dungeonHeaderLabelClaimLocation.TabIndex = 17;
-            this.dungeonHeaderLabelClaimLocation.Text = "dungeonHeaderLabel4";
-            // 
-            // dungeonHeaderLabelClaimData
-            // 
-            this.dungeonHeaderLabelClaimData.AutoSize = true;
-            this.dungeonHeaderLabelClaimData.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonHeaderLabelClaimData.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
-            this.dungeonHeaderLabelClaimData.ForeColor = System.Drawing.Color.Black;
-            this.dungeonHeaderLabelClaimData.Location = new System.Drawing.Point(156, 302);
-            this.dungeonHeaderLabelClaimData.Name = "dungeonHeaderLabelClaimData";
-            this.dungeonHeaderLabelClaimData.Size = new System.Drawing.Size(205, 25);
-            this.dungeonHeaderLabelClaimData.TabIndex = 18;
-            this.dungeonHeaderLabelClaimData.Text = "dungeonHeaderLabel5";
-            // 
-            // dungeonHeaderLabelClaimStatus
-            // 
-            this.dungeonHeaderLabelClaimStatus.AutoSize = true;
-            this.dungeonHeaderLabelClaimStatus.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonHeaderLabelClaimStatus.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
-            this.dungeonHeaderLabelClaimStatus.ForeColor = System.Drawing.Color.Black;
-            this.dungeonHeaderLabelClaimStatus.Location = new System.Drawing.Point(156, 335);
-            this.dungeonHeaderLabelClaimStatus.Name = "dungeonHeaderLabelClaimStatus";
-            this.dungeonHeaderLabelClaimStatus.Size = new System.Drawing.Size(205, 25);
-            this.dungeonHeaderLabelClaimStatus.TabIndex = 19;
-            this.dungeonHeaderLabelClaimStatus.Text = "dungeonHeaderLabel6";
-            // 
-            // buttonClaimProcessClaim
-            // 
-            this.buttonClaimProcessClaim.BackColor = System.Drawing.Color.White;
-            this.buttonClaimProcessClaim.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
-            this.buttonClaimProcessClaim.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.buttonClaimProcessClaim.EnteredBorderColor = System.Drawing.Color.White;
-            this.buttonClaimProcessClaim.EnteredColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
-            this.buttonClaimProcessClaim.Font = new System.Drawing.Font("Gadugi", 12F, System.Drawing.FontStyle.Bold);
-            this.buttonClaimProcessClaim.Image = null;
-            this.buttonClaimProcessClaim.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonClaimProcessClaim.InactiveColor = System.Drawing.Color.SteelBlue;
-            this.buttonClaimProcessClaim.Location = new System.Drawing.Point(448, 327);
-            this.buttonClaimProcessClaim.Name = "buttonClaimProcessClaim";
-            this.buttonClaimProcessClaim.PressedBorderColor = System.Drawing.Color.Black;
-            this.buttonClaimProcessClaim.PressedColor = System.Drawing.Color.Silver;
-            this.buttonClaimProcessClaim.Size = new System.Drawing.Size(182, 33);
-            this.buttonClaimProcessClaim.TabIndex = 26;
-            this.buttonClaimProcessClaim.Text = "Process Claim";
-            this.buttonClaimProcessClaim.TextAlignment = System.Drawing.StringAlignment.Center;
-            // 
-            // buttonClaimCancel
-            // 
-            this.buttonClaimCancel.BackColor = System.Drawing.Color.White;
-            this.buttonClaimCancel.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
-            this.buttonClaimCancel.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.buttonClaimCancel.EnteredBorderColor = System.Drawing.Color.White;
-            this.buttonClaimCancel.EnteredColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
-            this.buttonClaimCancel.Font = new System.Drawing.Font("Gadugi", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonClaimCancel.Image = null;
-            this.buttonClaimCancel.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonClaimCancel.InactiveColor = System.Drawing.Color.GhostWhite;
-            this.buttonClaimCancel.Location = new System.Drawing.Point(648, 327);
-            this.buttonClaimCancel.Name = "buttonClaimCancel";
-            this.buttonClaimCancel.PressedBorderColor = System.Drawing.Color.Black;
-            this.buttonClaimCancel.PressedColor = System.Drawing.Color.Silver;
-            this.buttonClaimCancel.Size = new System.Drawing.Size(74, 33);
-            this.buttonClaimCancel.TabIndex = 27;
-            this.buttonClaimCancel.Text = "Cancel";
-            this.buttonClaimCancel.TextAlignment = System.Drawing.StringAlignment.Center;
-            // 
-            // dungeonLabel8
-            // 
-            this.dungeonLabel8.AutoSize = true;
-            this.dungeonLabel8.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel8.Font = new System.Drawing.Font("Segoe UI", 11F);
-            this.dungeonLabel8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
-            this.dungeonLabel8.Location = new System.Drawing.Point(777, 128);
-            this.dungeonLabel8.Name = "dungeonLabel8";
-            this.dungeonLabel8.Size = new System.Drawing.Size(124, 20);
-            this.dungeonLabel8.TabIndex = 23;
-            this.dungeonLabel8.Text = "Upload an image";
-            // 
-            // btnClearForm
-            // 
-            this.btnClearForm.BackColor = System.Drawing.Color.White;
-            this.btnClearForm.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
-            this.btnClearForm.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnClearForm.EnteredBorderColor = System.Drawing.Color.White;
-            this.btnClearForm.EnteredColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
-            this.btnClearForm.Font = new System.Drawing.Font("Calibri", 15F);
-            this.btnClearForm.Image = null;
-            this.btnClearForm.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnClearForm.InactiveColor = System.Drawing.Color.FloralWhite;
-            this.btnClearForm.Location = new System.Drawing.Point(195, 628);
-            this.btnClearForm.Name = "btnClearForm";
-            this.btnClearForm.PressedBorderColor = System.Drawing.Color.Black;
-            this.btnClearForm.PressedColor = System.Drawing.Color.Silver;
-            this.btnClearForm.Size = new System.Drawing.Size(114, 42);
-            this.btnClearForm.TabIndex = 24;
-            this.btnClearForm.Text = "Clear Form";
-            this.btnClearForm.TextAlignment = System.Drawing.StringAlignment.Center;
-            // 
-            // aloneComboBoxHistorySelectAction
-            // 
-            this.aloneComboBoxHistorySelectAction.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.aloneComboBoxHistorySelectAction.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
-            this.aloneComboBoxHistorySelectAction.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.aloneComboBoxHistorySelectAction.EnabledCalc = true;
-            this.aloneComboBoxHistorySelectAction.FormattingEnabled = true;
-            this.aloneComboBoxHistorySelectAction.ItemHeight = 23;
-            this.aloneComboBoxHistorySelectAction.Items.AddRange(new object[] {
-            "Select Action: All actions",
-            "Registered",
-            "Item Claimed",
-            "Updated"});
-            this.aloneComboBoxHistorySelectAction.Location = new System.Drawing.Point(523, 88);
-            this.aloneComboBoxHistorySelectAction.Name = "aloneComboBoxHistorySelectAction";
-            this.aloneComboBoxHistorySelectAction.Size = new System.Drawing.Size(194, 29);
-            this.aloneComboBoxHistorySelectAction.TabIndex = 1;
-            // 
-            // poisonDataGridViewHistory
-            // 
-            this.poisonDataGridViewHistory.AllowUserToResizeRows = false;
-            this.poisonDataGridViewHistory.BackgroundColor = System.Drawing.Color.White;
-            this.poisonDataGridViewHistory.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.poisonDataGridViewHistory.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.None;
-            this.poisonDataGridViewHistory.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle20.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle20.BackColor = System.Drawing.Color.DarkBlue;
-            dataGridViewCellStyle20.Font = new System.Drawing.Font("Segoe UI", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            dataGridViewCellStyle20.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle20.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
-            dataGridViewCellStyle20.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
-            dataGridViewCellStyle20.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.poisonDataGridViewHistory.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle20;
-            this.poisonDataGridViewHistory.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.poisonDataGridViewHistory.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.historyLogID,
-            this.historyTimestamp,
-            this.historyAction,
-            this.historyItemID,
-            this.historyItemName,
-            this.historyPerformedBy,
-            this.historyDetails});
-            dataGridViewCellStyle21.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle21.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle21.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            dataGridViewCellStyle21.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(136)))), ((int)(((byte)(136)))), ((int)(((byte)(136)))));
-            dataGridViewCellStyle21.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
-            dataGridViewCellStyle21.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
-            dataGridViewCellStyle21.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.poisonDataGridViewHistory.DefaultCellStyle = dataGridViewCellStyle21;
-            this.poisonDataGridViewHistory.EnableHeadersVisualStyles = false;
-            this.poisonDataGridViewHistory.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.poisonDataGridViewHistory.GridColor = System.Drawing.Color.White;
-            this.poisonDataGridViewHistory.Location = new System.Drawing.Point(17, 138);
-            this.poisonDataGridViewHistory.Name = "poisonDataGridViewHistory";
-            this.poisonDataGridViewHistory.RowHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle22.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle22.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(174)))), ((int)(((byte)(219)))));
-            dataGridViewCellStyle22.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            dataGridViewCellStyle22.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle22.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
-            dataGridViewCellStyle22.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
-            dataGridViewCellStyle22.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.poisonDataGridViewHistory.RowHeadersDefaultCellStyle = dataGridViewCellStyle22;
-            this.poisonDataGridViewHistory.RowHeadersVisible = false;
-            this.poisonDataGridViewHistory.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
-            this.poisonDataGridViewHistory.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.poisonDataGridViewHistory.Size = new System.Drawing.Size(1189, 540);
-            this.poisonDataGridViewHistory.TabIndex = 8;
-            // 
-            // historyDetails
-            // 
-            this.historyDetails.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.historyDetails.HeaderText = "Details";
-            this.historyDetails.Name = "historyDetails";
-            // 
-            // historyPerformedBy
-            // 
-            this.historyPerformedBy.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.historyPerformedBy.HeaderText = "Performed By / Claimant";
-            this.historyPerformedBy.Name = "historyPerformedBy";
-            // 
-            // historyItemName
-            // 
-            this.historyItemName.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.historyItemName.HeaderText = "Item Name";
-            this.historyItemName.Name = "historyItemName";
-            // 
-            // historyItemID
-            // 
-            this.historyItemID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.historyItemID.HeaderText = "Item ID";
-            this.historyItemID.Name = "historyItemID";
-            // 
-            // historyAction
-            // 
-            this.historyAction.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.historyAction.HeaderText = "Action";
-            this.historyAction.Name = "historyAction";
-            // 
-            // historyTimestamp
-            // 
-            this.historyTimestamp.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.historyTimestamp.HeaderText = "Timestamp";
-            this.historyTimestamp.Name = "historyTimestamp";
-            // 
-            // historyLogID
-            // 
-            this.historyLogID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.historyLogID.HeaderText = "Log ID";
-            this.historyLogID.Name = "historyLogID";
-            // 
-            // bigLabel15
-            // 
-            this.bigLabel15.AutoSize = true;
-            this.bigLabel15.BackColor = System.Drawing.Color.Transparent;
-            this.bigLabel15.Font = new System.Drawing.Font("Segoe UI Semibold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bigLabel15.ForeColor = System.Drawing.Color.Black;
-            this.bigLabel15.Location = new System.Drawing.Point(15, 14);
-            this.bigLabel15.Name = "bigLabel15";
-            this.bigLabel15.Size = new System.Drawing.Size(171, 25);
-            this.bigLabel15.TabIndex = 9;
-            this.bigLabel15.Text = "Audit &History Logs";
-            // 
-            // dungeonLabel9
-            // 
-            this.dungeonLabel9.AutoSize = true;
-            this.dungeonLabel9.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonLabel9.Font = new System.Drawing.Font("Segoe UI", 11F);
-            this.dungeonLabel9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
-            this.dungeonLabel9.Location = new System.Drawing.Point(17, 40);
-            this.dungeonLabel9.Name = "dungeonLabel9";
-            this.dungeonLabel9.Size = new System.Drawing.Size(395, 20);
-            this.dungeonLabel9.TabIndex = 24;
-            this.dungeonLabel9.Text = "Track all system activities, registration, claims, and updates";
-            // 
-            // dungeonTextBoxHistorySearch
-            // 
-            this.dungeonTextBoxHistorySearch.BackColor = System.Drawing.Color.Transparent;
-            this.dungeonTextBoxHistorySearch.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.dungeonTextBoxHistorySearch.EdgeColor = System.Drawing.Color.White;
-            this.dungeonTextBoxHistorySearch.Font = new System.Drawing.Font("Tahoma", 11F);
-            this.dungeonTextBoxHistorySearch.ForeColor = System.Drawing.Color.DimGray;
-            this.dungeonTextBoxHistorySearch.Location = new System.Drawing.Point(20, 88);
-            this.dungeonTextBoxHistorySearch.MaxLength = 32767;
-            this.dungeonTextBoxHistorySearch.Multiline = false;
-            this.dungeonTextBoxHistorySearch.Name = "dungeonTextBoxHistorySearch";
-            this.dungeonTextBoxHistorySearch.ReadOnly = false;
-            this.dungeonTextBoxHistorySearch.Size = new System.Drawing.Size(497, 28);
-            this.dungeonTextBoxHistorySearch.TabIndex = 27;
-            this.dungeonTextBoxHistorySearch.Text = "🔍 Search by Item ID, Name, or Description";
-            this.dungeonTextBoxHistorySearch.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.dungeonTextBoxHistorySearch.UseSystemPasswordChar = false;
+            // aloneComboBoxCategory
+            // 
+            this.aloneComboBoxCategory.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.aloneComboBoxCategory.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
+            this.aloneComboBoxCategory.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.aloneComboBoxCategory.EnabledCalc = true;
+            this.aloneComboBoxCategory.Font = new System.Drawing.Font("Segoe UI", 12.5F);
+            this.aloneComboBoxCategory.FormattingEnabled = true;
+            this.aloneComboBoxCategory.ItemHeight = 38;
+            this.aloneComboBoxCategory.Items.AddRange(new object[] {
+            "Category: All"});
+            this.aloneComboBoxCategory.Location = new System.Drawing.Point(1012, 53);
+            this.aloneComboBoxCategory.Name = "aloneComboBoxCategory";
+            this.aloneComboBoxCategory.Size = new System.Drawing.Size(194, 44);
+            this.aloneComboBoxCategory.TabIndex = 1;
+            // 
+            // bigTextBoxClaimSearch
+            // 
+            this.bigTextBoxClaimSearch.BackColor = System.Drawing.Color.Transparent;
+            this.bigTextBoxClaimSearch.Font = new System.Drawing.Font("Tahoma", 11F);
+            this.bigTextBoxClaimSearch.ForeColor = System.Drawing.Color.DimGray;
+            this.bigTextBoxClaimSearch.Image = null;
+            this.bigTextBoxClaimSearch.Location = new System.Drawing.Point(17, 54);
+            this.bigTextBoxClaimSearch.MaxLength = 32767;
+            this.bigTextBoxClaimSearch.Multiline = false;
+            this.bigTextBoxClaimSearch.Name = "bigTextBoxClaimSearch";
+            this.bigTextBoxClaimSearch.ReadOnly = false;
+            this.bigTextBoxClaimSearch.Size = new System.Drawing.Size(980, 41);
+            this.bigTextBoxClaimSearch.TabIndex = 0;
+            this.bigTextBoxClaimSearch.Text = "🔍 Search by Item ID, Name, or Description";
+            this.bigTextBoxClaimSearch.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
+            this.bigTextBoxClaimSearch.UseSystemPasswordChar = false;
+            // 
+            // tabPage4
+            // 
+            this.tabPage4.BackColor = System.Drawing.Color.Azure;
+            this.tabPage4.Controls.Add(this.metroPanel4);
+            this.tabPage4.Location = new System.Drawing.Point(0, 40);
+            this.tabPage4.Name = "tabPage4";
+            this.tabPage4.Padding = new System.Windows.Forms.Padding(3);
+            this.tabPage4.Size = new System.Drawing.Size(1249, 729);
+            this.tabPage4.TabIndex = 3;
+            this.tabPage4.Text = "History Logs";
             // 
             // metroPanel4
             // 
@@ -1741,25 +1590,17 @@
             this.metroPanel4.ThemeAuthor = "Taiizor";
             this.metroPanel4.ThemeName = "MetroLight";
             // 
-            // poisonDateTimeHistoryFrom
+            // bigLabel21
             // 
-            this.poisonDateTimeHistoryFrom.FontSize = ReaLTaiizor.Extension.Poison.PoisonDateTimeSize.Medium;
-            this.poisonDateTimeHistoryFrom.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.poisonDateTimeHistoryFrom.Location = new System.Drawing.Point(790, 87);
-            this.poisonDateTimeHistoryFrom.MinimumSize = new System.Drawing.Size(0, 29);
-            this.poisonDateTimeHistoryFrom.Name = "poisonDateTimeHistoryFrom";
-            this.poisonDateTimeHistoryFrom.Size = new System.Drawing.Size(104, 29);
-            this.poisonDateTimeHistoryFrom.TabIndex = 28;
-            // 
-            // poisonDateTimeHistoryTo
-            // 
-            this.poisonDateTimeHistoryTo.FontSize = ReaLTaiizor.Extension.Poison.PoisonDateTimeSize.Medium;
-            this.poisonDateTimeHistoryTo.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.poisonDateTimeHistoryTo.Location = new System.Drawing.Point(934, 87);
-            this.poisonDateTimeHistoryTo.MinimumSize = new System.Drawing.Size(0, 29);
-            this.poisonDateTimeHistoryTo.Name = "poisonDateTimeHistoryTo";
-            this.poisonDateTimeHistoryTo.Size = new System.Drawing.Size(104, 29);
-            this.poisonDateTimeHistoryTo.TabIndex = 29;
+            this.bigLabel21.AutoSize = true;
+            this.bigLabel21.BackColor = System.Drawing.Color.Transparent;
+            this.bigLabel21.Font = new System.Drawing.Font("Consolas", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bigLabel21.ForeColor = System.Drawing.Color.Black;
+            this.bigLabel21.Location = new System.Drawing.Point(901, 89);
+            this.bigLabel21.Name = "bigLabel21";
+            this.bigLabel21.Size = new System.Drawing.Size(30, 22);
+            this.bigLabel21.TabIndex = 31;
+            this.bigLabel21.Text = "To";
             // 
             // bigLabel17
             // 
@@ -1773,78 +1614,248 @@
             this.bigLabel17.TabIndex = 30;
             this.bigLabel17.Text = "From";
             // 
-            // bigLabel21
+            // poisonDateTimeHistoryTo
             // 
-            this.bigLabel21.AutoSize = true;
-            this.bigLabel21.BackColor = System.Drawing.Color.Transparent;
-            this.bigLabel21.Font = new System.Drawing.Font("Consolas", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bigLabel21.ForeColor = System.Drawing.Color.Black;
-            this.bigLabel21.Location = new System.Drawing.Point(901, 89);
-            this.bigLabel21.Name = "bigLabel21";
-            this.bigLabel21.Size = new System.Drawing.Size(30, 22);
-            this.bigLabel21.TabIndex = 31;
-            this.bigLabel21.Text = "To";
+            this.poisonDateTimeHistoryTo.FontSize = ReaLTaiizor.Extension.Poison.PoisonDateTimeSize.Medium;
+            this.poisonDateTimeHistoryTo.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.poisonDateTimeHistoryTo.Location = new System.Drawing.Point(934, 87);
+            this.poisonDateTimeHistoryTo.MinimumSize = new System.Drawing.Size(0, 29);
+            this.poisonDateTimeHistoryTo.Name = "poisonDateTimeHistoryTo";
+            this.poisonDateTimeHistoryTo.Size = new System.Drawing.Size(104, 30);
+            this.poisonDateTimeHistoryTo.TabIndex = 29;
             // 
-            // status
+            // poisonDateTimeHistoryFrom
             // 
-            this.status.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.status.FillWeight = 99.72562F;
-            this.status.HeaderText = "Status";
-            this.status.Name = "status";
+            this.poisonDateTimeHistoryFrom.FontSize = ReaLTaiizor.Extension.Poison.PoisonDateTimeSize.Medium;
+            this.poisonDateTimeHistoryFrom.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.poisonDateTimeHistoryFrom.Location = new System.Drawing.Point(790, 87);
+            this.poisonDateTimeHistoryFrom.MinimumSize = new System.Drawing.Size(0, 29);
+            this.poisonDateTimeHistoryFrom.Name = "poisonDateTimeHistoryFrom";
+            this.poisonDateTimeHistoryFrom.Size = new System.Drawing.Size(104, 30);
+            this.poisonDateTimeHistoryFrom.TabIndex = 28;
             // 
-            // dateReported
+            // dungeonTextBoxHistorySearch
             // 
-            this.dateReported.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.dateReported.FillWeight = 100.4547F;
-            this.dateReported.HeaderText = "Date";
-            this.dateReported.Name = "dateReported";
+            this.dungeonTextBoxHistorySearch.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonTextBoxHistorySearch.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
+            this.dungeonTextBoxHistorySearch.EdgeColor = System.Drawing.Color.White;
+            this.dungeonTextBoxHistorySearch.Font = new System.Drawing.Font("Tahoma", 11F);
+            this.dungeonTextBoxHistorySearch.ForeColor = System.Drawing.Color.DimGray;
+            this.dungeonTextBoxHistorySearch.Location = new System.Drawing.Point(20, 88);
+            this.dungeonTextBoxHistorySearch.MaxLength = 32767;
+            this.dungeonTextBoxHistorySearch.Multiline = false;
+            this.dungeonTextBoxHistorySearch.Name = "dungeonTextBoxHistorySearch";
+            this.dungeonTextBoxHistorySearch.ReadOnly = false;
+            this.dungeonTextBoxHistorySearch.Size = new System.Drawing.Size(497, 28);
+            this.dungeonTextBoxHistorySearch.TabIndex = 27;
+            this.dungeonTextBoxHistorySearch.Text = "🔍 Search by Item ID, Name, or Description";
+            this.dungeonTextBoxHistorySearch.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
+            this.dungeonTextBoxHistorySearch.UseSystemPasswordChar = false;
             // 
-            // type
+            // dungeonLabel9
             // 
-            this.type.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.type.FillWeight = 99.74722F;
-            this.type.HeaderText = "Type";
-            this.type.Name = "type";
+            this.dungeonLabel9.AutoSize = true;
+            this.dungeonLabel9.BackColor = System.Drawing.Color.Transparent;
+            this.dungeonLabel9.Font = new System.Drawing.Font("Segoe UI", 11F);
+            this.dungeonLabel9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(76)))), ((int)(((byte)(76)))), ((int)(((byte)(77)))));
+            this.dungeonLabel9.Location = new System.Drawing.Point(17, 40);
+            this.dungeonLabel9.Name = "dungeonLabel9";
+            this.dungeonLabel9.Size = new System.Drawing.Size(395, 20);
+            this.dungeonLabel9.TabIndex = 24;
+            this.dungeonLabel9.Text = "Track all system activities, registration, claims, and updates";
             // 
-            // location
+            // bigLabel15
             // 
-            this.location.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.location.FillWeight = 99.70914F;
-            this.location.HeaderText = "Location";
-            this.location.Name = "location";
+            this.bigLabel15.AutoSize = true;
+            this.bigLabel15.BackColor = System.Drawing.Color.Transparent;
+            this.bigLabel15.Font = new System.Drawing.Font("Segoe UI Semibold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bigLabel15.ForeColor = System.Drawing.Color.Black;
+            this.bigLabel15.Location = new System.Drawing.Point(15, 14);
+            this.bigLabel15.Name = "bigLabel15";
+            this.bigLabel15.Size = new System.Drawing.Size(171, 25);
+            this.bigLabel15.TabIndex = 9;
+            this.bigLabel15.Text = "Audit &History Logs";
             // 
-            // category
+            // poisonDataGridViewHistory
             // 
-            this.category.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.category.FillWeight = 100.4357F;
-            this.category.HeaderText = "Category";
-            this.category.Name = "category";
+            this.poisonDataGridViewHistory.AllowUserToResizeRows = false;
+            this.poisonDataGridViewHistory.BackgroundColor = System.Drawing.Color.White;
+            this.poisonDataGridViewHistory.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.poisonDataGridViewHistory.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.None;
+            this.poisonDataGridViewHistory.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle53.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle53.BackColor = System.Drawing.Color.DarkBlue;
+            dataGridViewCellStyle53.Font = new System.Drawing.Font("Segoe UI", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle53.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle53.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
+            dataGridViewCellStyle53.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
+            dataGridViewCellStyle53.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.poisonDataGridViewHistory.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle53;
+            this.poisonDataGridViewHistory.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.poisonDataGridViewHistory.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.historyLogID,
+            this.historyTimestamp,
+            this.historyAction,
+            this.historyItemID,
+            this.historyItemName,
+            this.historyPerformedBy,
+            this.historyDetails});
+            dataGridViewCellStyle54.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle54.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle54.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle54.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(136)))), ((int)(((byte)(136)))), ((int)(((byte)(136)))));
+            dataGridViewCellStyle54.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
+            dataGridViewCellStyle54.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
+            dataGridViewCellStyle54.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.poisonDataGridViewHistory.DefaultCellStyle = dataGridViewCellStyle54;
+            this.poisonDataGridViewHistory.EnableHeadersVisualStyles = false;
+            this.poisonDataGridViewHistory.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            this.poisonDataGridViewHistory.GridColor = System.Drawing.Color.White;
+            this.poisonDataGridViewHistory.Location = new System.Drawing.Point(17, 138);
+            this.poisonDataGridViewHistory.Name = "poisonDataGridViewHistory";
+            this.poisonDataGridViewHistory.RowHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle55.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle55.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(174)))), ((int)(((byte)(219)))));
+            dataGridViewCellStyle55.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle55.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle55.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(198)))), ((int)(((byte)(247)))));
+            dataGridViewCellStyle55.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
+            dataGridViewCellStyle55.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.poisonDataGridViewHistory.RowHeadersDefaultCellStyle = dataGridViewCellStyle55;
+            this.poisonDataGridViewHistory.RowHeadersVisible = false;
+            this.poisonDataGridViewHistory.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
+            this.poisonDataGridViewHistory.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.poisonDataGridViewHistory.Size = new System.Drawing.Size(1189, 540);
+            this.poisonDataGridViewHistory.TabIndex = 8;
             // 
-            // itemName
+            // historyLogID
             // 
-            this.itemName.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.itemName.FillWeight = 99.72569F;
-            this.itemName.HeaderText = "Item Name";
-            this.itemName.Name = "itemName";
+            this.historyLogID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.historyLogID.HeaderText = "Log ID";
+            this.historyLogID.Name = "historyLogID";
             // 
-            // itemImage
+            // historyTimestamp
             // 
-            this.itemImage.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.itemImage.FillWeight = 100.4548F;
-            this.itemImage.HeaderText = "Image";
-            this.itemImage.Name = "itemImage";
+            this.historyTimestamp.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.historyTimestamp.HeaderText = "Timestamp";
+            this.historyTimestamp.Name = "historyTimestamp";
+            // 
+            // historyAction
+            // 
+            this.historyAction.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.historyAction.HeaderText = "Action";
+            this.historyAction.Name = "historyAction";
+            // 
+            // historyItemID
+            // 
+            this.historyItemID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.historyItemID.HeaderText = "Item ID";
+            this.historyItemID.Name = "historyItemID";
+            // 
+            // historyItemName
+            // 
+            this.historyItemName.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.historyItemName.HeaderText = "Item Name";
+            this.historyItemName.Name = "historyItemName";
+            // 
+            // historyPerformedBy
+            // 
+            this.historyPerformedBy.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.historyPerformedBy.HeaderText = "Performed By / Claimant";
+            this.historyPerformedBy.Name = "historyPerformedBy";
+            // 
+            // historyDetails
+            // 
+            this.historyDetails.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.historyDetails.HeaderText = "Details";
+            this.historyDetails.Name = "historyDetails";
+            // 
+            // aloneComboBoxHistorySelectAction
+            // 
+            this.aloneComboBoxHistorySelectAction.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.aloneComboBoxHistorySelectAction.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
+            this.aloneComboBoxHistorySelectAction.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.aloneComboBoxHistorySelectAction.EnabledCalc = true;
+            this.aloneComboBoxHistorySelectAction.FormattingEnabled = true;
+            this.aloneComboBoxHistorySelectAction.ItemHeight = 23;
+            this.aloneComboBoxHistorySelectAction.Items.AddRange(new object[] {
+            "Select Action: All actions",
+            "Registered",
+            "Item Claimed",
+            "Updated"});
+            this.aloneComboBoxHistorySelectAction.Location = new System.Drawing.Point(523, 88);
+            this.aloneComboBoxHistorySelectAction.Name = "aloneComboBoxHistorySelectAction";
+            this.aloneComboBoxHistorySelectAction.Size = new System.Drawing.Size(194, 29);
+            this.aloneComboBoxHistorySelectAction.TabIndex = 1;
             // 
             // itemID
             // 
             this.itemID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            dataGridViewCellStyle13.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            dataGridViewCellStyle13.ForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle13.SelectionBackColor = System.Drawing.Color.DodgerBlue;
-            dataGridViewCellStyle13.SelectionForeColor = System.Drawing.Color.White;
-            this.itemID.DefaultCellStyle = dataGridViewCellStyle13;
+            this.itemID.DataPropertyName = "ItemID";
+            dataGridViewCellStyle46.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            dataGridViewCellStyle46.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle46.SelectionBackColor = System.Drawing.Color.DodgerBlue;
+            dataGridViewCellStyle46.SelectionForeColor = System.Drawing.Color.White;
+            this.itemID.DefaultCellStyle = dataGridViewCellStyle46;
             this.itemID.FillWeight = 99.74728F;
             this.itemID.HeaderText = "Item ID";
             this.itemID.Name = "itemID";
+            // 
+            // itemImage
+            // 
+            this.itemImage.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.itemImage.DataPropertyName = "ItemImage";
+            this.itemImage.FillWeight = 100.4548F;
+            this.itemImage.HeaderText = "Image";
+            this.itemImage.Name = "itemImage";
+            // 
+            // itemName
+            // 
+            this.itemName.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.itemName.DataPropertyName = "ItemName";
+            this.itemName.FillWeight = 99.72569F;
+            this.itemName.HeaderText = "Item Name";
+            this.itemName.Name = "itemName";
+            // 
+            // category
+            // 
+            this.category.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.category.DataPropertyName = "Category";
+            this.category.FillWeight = 100.4357F;
+            this.category.HeaderText = "Category";
+            this.category.Name = "category";
+            // 
+            // location
+            // 
+            this.location.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.location.DataPropertyName = "Location";
+            this.location.FillWeight = 99.70914F;
+            this.location.HeaderText = "Location";
+            this.location.Name = "location";
+            // 
+            // type
+            // 
+            this.type.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.type.DataPropertyName = "Type";
+            this.type.FillWeight = 99.74722F;
+            this.type.HeaderText = "Type";
+            this.type.Name = "type";
+            // 
+            // dateReported
+            // 
+            this.dateReported.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.dateReported.DataPropertyName = "DateReported";
+            this.dateReported.FillWeight = 100.4547F;
+            this.dateReported.HeaderText = "Date";
+            this.dateReported.Name = "dateReported";
+            // 
+            // status
+            // 
+            this.status.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.status.DataPropertyName = "Status";
+            this.status.FillWeight = 99.72562F;
+            this.status.HeaderText = "Status";
+            this.status.Name = "status";
             // 
             // Dashboard
             // 
@@ -1871,18 +1882,18 @@
             this.metroPanel3.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox)).EndInit();
             this.tabPage3.ResumeLayout(false);
-            this.tabPage4.ResumeLayout(false);
-            this.metroPanelClaim1.ResumeLayout(false);
-            this.metroPanelClaim1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.poisonDataGridViewClaim)).EndInit();
+            this.metroPanelClaim3.ResumeLayout(false);
+            this.metroPanelClaim3.PerformLayout();
             this.metroPanelClaim2.ResumeLayout(false);
             this.metroPanelClaim2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.hopePictureBoxClaim)).EndInit();
-            this.metroPanelClaim3.ResumeLayout(false);
-            this.metroPanelClaim3.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.poisonDataGridViewHistory)).EndInit();
+            this.metroPanelClaim1.ResumeLayout(false);
+            this.metroPanelClaim1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.poisonDataGridViewClaim)).EndInit();
+            this.tabPage4.ResumeLayout(false);
             this.metroPanel4.ResumeLayout(false);
             this.metroPanel4.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.poisonDataGridViewHistory)).EndInit();
             this.ResumeLayout(false);
 
         }
