@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using MongoDB.Driver.GridFS;
 
 namespace MiniCapstone
 {
@@ -14,6 +15,8 @@ namespace MiniCapstone
         private IMongoDatabase database;
 
         public IMongoCollection<BsonDocument> StaffCollection { get; private set; }
+        public IMongoCollection<BsonDocument> ItemsCollection { get; private set; }
+        public GridFSBucket GridFSBucket { get; private set; }
 
         public DatabaseConnections()
         {
@@ -22,6 +25,9 @@ namespace MiniCapstone
             client = new MongoClient(connectionString);
             database = client.GetDatabase("LostAndFound");
             StaffCollection = database.GetCollection<BsonDocument>("StaffLogin");
+            ItemsCollection = database.GetCollection<BsonDocument>("Items");
+
+            GridFSBucket = new GridFSBucket(database);
         }
     }
 }
